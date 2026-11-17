@@ -11,7 +11,7 @@ Team Cumulus 공식 사이트. 팀 project_id: SITE.
 - weatherfit/index.html은 weatherfit/build_landing.py로 생성한다. 직접 고치지 말고 스크립트를 고친 뒤 `python3 weatherfit/build_landing.py`를 저장소 루트에서 실행한다.
 - App Store 정보(앱 헤더·정보 띠·새로운 기능·정보 표·JSON-LD·허브 앱 목록)와 llms.txt·/apps.json은 tools/appstore/apps.json에서 생성한다. 랜딩의 `<!-- appstore:*:start/end -->` 사이와 llms.txt는 직접 고치지 않는다. 갱신: `python3 tools/appstore/sync.py && python3 tools/appstore/render.py`(저장소 루트). 본문 FAQ를 고치면 render만 다시 실행하면 FAQPage JSON-LD가 따라온다. Google Play 링크는 앱의 `play` 객체(packageId, status: testing|live)로 허브·/apps.json·llms.txt에만 나간다(docs/campaigns.md "Google Play" 참고).
 - 개발자 표기는 Team Cumulus만 쓴다. App Store 개발자 페이지 URL은 사이트·apps.json·llms.txt에 넣지 않는다(sync.py도 저장하지 않음). 사업자 정보(상호·대표자·사업자등록번호·이메일)는 2026-10-28 사용자 결정으로 공개한다: 원본은 tools/appstore/apps.json의 site(representative·businessNumber), 허브 푸터·_layouts/default.html 푸터·팀 개인정보 처리방침(/privacy/, /en/privacy/)·Organization JSON-LD·llms.txt에 나온다. 사업장 주소는 공개하지 않는다. 앱이 실제 지원 언어와 스토어 언어 표기가 다르면 tools/appstore/apps.json의 languageOverride로 맞춘다(출퇴근날씨: KO).
-- 팀 로고: assets/logo.svg(원본), logo-512.png·apple-touch-icon.png·favicon-32.png는 macOS `sips`로 생성.
+- 팀 로고(2026-11-17 교체): 원본은 벡터가 아닌 PNG이며 마케팅 저장소 `ad/brand/team-logo-source.png`에 있다. assets/의 logo-512.png·logo-168.png·apple-touch-icon.png·favicon-96.png·favicon-32.png는 `python3 ad/brand/make_logo.py assets`로 만든다. 파비콘만 구름이 꽉 차게 잘라 쓴다.
 - 지우지 않는 파일: CNAME, BingSiteAuth.xml, naver*.html, google*.html(Search Console), 67671e*.txt, fb31c6d1*.txt(IndexNow 키)(검색엔진 소유 확인용).
 - 앱 아이콘은 <app>/img/<app>-app-icon.png(icon-512.png 사본, render.py가 만듦)를 쓴다. 이미지 검색·AI가 앱별 아이콘을 구분하게 하려는 것. sitemap.xml 이미지 항목도 render.py가 만든다.
 - 배포 후 검색엔진에 갱신 알림: `python3 tools/indexnow.py`(IndexNow, Bing 등).
