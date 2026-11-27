@@ -65,11 +65,13 @@ def hub_card(data, app):
             meta += f' · ★ {AS.rating_text(store)} (평가 {store["userRatingCount"]}개)'
     else:
         meta = 'App Store 출시 예정'
+    if AS.play_testing(app):
+        meta += ' · 안드로이드 베타 테스트 중'
     parts = []
     if store:
         parts.append(f'<a href="{page["storeUrl"]}?pt={data["site"]["pt"]}&amp;ct=web-hub&amp;mt=8">App Store에서 보기</a>')
     if AS.play_url(app):
-        label = 'Google Play 테스트 참여' if AS.play_testing(app) else 'Google Play에서 보기'
+        label = 'Google Play 베타 테스트 참여' if AS.play_testing(app) else 'Google Play에서 보기'
         parts.append(f'<a href="{AS.play_link(app, "web-hub")}" rel="noopener">{label}</a>')
     parts += [f'<a href="{links["support"]["ko"]}">지원</a>', f'<a href="{links["privacy"]["ko"]}">개인정보 처리방침</a>']
     if 'en' in links['landing']:
