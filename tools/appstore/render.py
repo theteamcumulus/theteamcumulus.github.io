@@ -144,6 +144,8 @@ def catalog(data):
             entry['playStoreUrl'] = AS.play_url(a)
             entry['playPackageId'] = a['play']['packageId']
             entry['playStatus'] = a['play']['status']
+            if AS.play_testing(a):
+                entry['playTestingUrl'] = AS.play_testing_url(a)
         entry['fit'] = a['fit']
         apps.append(entry)
     return json.dumps({'publisher': data['site']['developer'], 'url': base + '/', 'email': data['site']['email'],

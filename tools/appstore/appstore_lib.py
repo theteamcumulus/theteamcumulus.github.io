@@ -176,6 +176,8 @@ def store_link(page, where, pt):
 
 
 PLAY_STORE = 'https://play.google.com/store/apps/details?id='
+# 비공개 테스트 참여(옵트인) 주소. 테스터 목록에 있는 Google 계정으로 열면 "테스터 되기" → Play에서 설치. 스토어 주소는 옵트인 전엔 404.
+PLAY_TESTING = 'https://play.google.com/apps/testing/'
 
 
 def play_url(app):
@@ -184,11 +186,20 @@ def play_url(app):
     return PLAY_STORE + play['packageId'] if play else None
 
 
+def play_testing_url(app):
+    """비공개 테스트 참여 주소(캠페인 없음, referrer를 받지 않는다). play.packageId가 없으면 None."""
+    play = app.get('play')
+    return PLAY_TESTING + play['packageId'] if play else None
+
+
 def play_link(app, ct):
-    """Google Play 캠페인 링크(docs/campaigns.md): referrer에 utm_source=cumulus.team·utm_medium=web·utm_campaign=<ct>."""
+    """Google Play 링크. 테스트 중(status testing)이면 참여 주소(2026-11-27, 스토어 주소는 테스터가 아니면 404라서),
+    출시 뒤에는 캠페인 링크(docs/campaigns.md): referrer에 utm_source=cumulus.team·utm_medium=web·utm_campaign=<ct>."""
     url = play_url(app)
     if not url:
         return None
+    if play_testing(app):
+        return play_testing_url(app)
     referrer = quote(f'utm_source=cumulus.team&utm_medium=web&utm_campaign={ct}', safe='')
     return f'{url}&amp;referrer={referrer}'
 

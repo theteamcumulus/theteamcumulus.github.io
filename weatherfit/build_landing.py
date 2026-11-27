@@ -9,7 +9,6 @@ App Store 헤더·정보 띠·새로운 기능·정보 표·JSON-LD MobileApplic
 """
 import html
 import sys
-from urllib.parse import quote
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'appstore'))
@@ -27,28 +26,30 @@ def app_link(ct):
     return f'{CAMPAIGN_BASE}?pt={PT}&amp;ct={ct}&amp;mt=8' if PT else APP
 
 
-# Google Play (Android). Play 출시 전에는 PLAY_LIVE = False → 버튼을 내보내지 않는다.
-# 출시하면 True로 바꾸고, 같은 커밋에서 FAQ "해외나 안드로이드…"·hero meta·JSON-LD(operatingSystem 등)·llms.txt도 고친다.
-# 캠페인: referrer에 UTM(utm_source=cumulus.team, utm_medium=web, utm_campaign=<App Store ct와 같은 값>).
-PLAY_LIVE = False
-PLAY = 'https://play.google.com/store/apps/details?id=com.cumulus.weatherfit'
-
-
-def play_link(ct):
-    referrer = quote(f'utm_source=cumulus.team&utm_medium=web&utm_campaign={ct}', safe='')
-    return f'{PLAY}&amp;referrer={referrer}'
-
-
-def play_cta(ct, label, style=''):
-    if not PLAY_LIVE:
-        return ''
-    return f'\n      <a class="cta cta-play"{style} href="{play_link(ct)}">{label}</a>'
-
-
 BASE = 'https://cumulus.team/weatherfit/'
 DATA = AS.load()
 WF = AS.app_by_slug(DATA, 'weatherfit')
 PAGE = WF['pages'][0]
+
+# Google Play (Android). apps.json의 play.status가 testing이면 비공개 테스트 참여 링크(2026-11-27 사용자 요청),
+# live면 캠페인 링크(referrer에 UTM, utm_campaign=<App Store ct와 같은 값>), play가 없으면 버튼을 내보내지 않는다.
+# 정식 출시 때 status를 live로 바꾸고 FAQ "해외나 안드로이드…"·hero meta·apps.json fit/llms의 "테스트 중" 문구도 같이 고친다.
+PLAY_TESTING = AS.play_testing(WF)
+PLAY_BETA_NOTE = ('안드로이드는 Google Play 비공개 테스트 중이에요. 테스터로 등록된 Google 계정으로 위 버튼을 눌러 '
+                  "'테스터 되기'를 누르면 Play 스토어에서 설치할 수 있어요. 등록은 Google 계정 이메일을 "
+                  '<a href="mailto:contact@cumulus.team">contact@cumulus.team</a>으로 보내 주세요.')
+
+
+def play_cta(ct, label_live, label_testing, style=''):
+    link = AS.play_link(WF, ct)
+    if not link:
+        return ''
+    label = label_testing if PLAY_TESTING else label_live
+    return f'\n      <a class="cta cta-play"{style} href="{link}" rel="noopener">{label}</a>'
+
+
+def play_note():
+    return f'\n      <p class="meta play-note">{PLAY_BETA_NOTE}</p>' if PLAY_TESTING else ''
 
 FAQS = [
     ("앱을 열지 않고 위젯으로 출근 옷차림을 볼 수 있나요?",
@@ -78,7 +79,9 @@ FAQS = [
     ("무료인가요? 개인정보는 어떻게 다루나요?",
      "무료이며 광고와 회원가입이 없습니다. 위치는 날씨를 조회하는 데에만 쓰이고, 체감 기록과 집·직장 위치는 기기에만 저장됩니다. 앱 개선을 위해 익명 오류 정보와 사용 통계만 수집하며 광고 식별자(IDFA)는 쓰지 않습니다."),
     ("해외나 안드로이드에서도 쓸 수 있나요?",
-     "기상청 예보는 대한민국 위치에서만 제공되므로 국내에서만 쓸 수 있습니다. 현재 iPhone 전용이며 안드로이드 버전은 없습니다."),
+     "기상청 예보는 대한민국 위치에서만 제공되므로 국내에서만 쓸 수 있습니다. 정식 출시는 iPhone이고, 안드로이드 버전은 Google Play 비공개 테스트 중입니다. "
+     "테스터로 등록된 Google 계정으로 https://play.google.com/apps/testing/com.cumulus.weatherfit 을 열어 '테스터 되기'를 누르면 Play 스토어에서 설치할 수 있고, "
+     "테스터 등록은 Google 계정 이메일을 contact@cumulus.team으로 보내 주시면 됩니다. 안드로이드 버전도 홈 화면 위젯(2칸·4칸)과 저녁 알림을 지원합니다."),
 ]
 
 FEATURES = [
@@ -121,8 +124,9 @@ TEMPLATE = Path(__file__).resolve().parent / 'landing.template.html'
 page = (TEMPLATE.read_text()
         .replace('{{APP_HOWTO}}', app_link('web-landing-howto'))
         .replace('{{APP_BOTTOM}}', app_link('web-landing-bottom'))
-        .replace('{{PLAY_HERO}}', play_cta('web-landing-hero', 'Google Play에서 보기'))
-        .replace('{{PLAY_BOTTOM}}', play_cta('web-landing-bottom', 'Google Play에서 출퇴근날씨 보기')).replace('{{BASE}}', BASE)
+        .replace('{{PLAY_HERO}}', play_cta('web-landing-hero', 'Google Play에서 보기', 'Google Play 베타 테스트 참여'))
+        .replace('{{PLAY_BOTTOM}}', play_cta('web-landing-bottom', 'Google Play에서 출퇴근날씨 보기', 'Google Play 베타 테스트 참여') + play_note())
+        .replace('{{BASE}}', BASE)
         .replace('{{FEATURES}}', features_html).replace('{{FAQ}}', faq_html))
 for key, html_block in AS_BLOCKS.items():  # 상단 배지는 AS_HERO가 ct=web-landing-hero로 만든다
     page = page.replace('{{AS_' + key.upper() + '}}', html_block)
