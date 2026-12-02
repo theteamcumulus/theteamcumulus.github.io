@@ -1,0 +1,77 @@
+---
+layout: null
+permalink: /kindly/card/
+---
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kindly에서 마음이 도착했어요</title>
+  <meta name="description" content="Kindly(카인들리)에서 보낸 문장 카드예요. 앱에서 매일 다정한 문장을 받아 보세요.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFF9F3">
+  <meta name="apple-itunes-app" content="app-id=6819722166">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.kakaocdn.net; style-src 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" sizes="32x32" href="/kindly/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/kindly/img/apple-touch-icon.png">
+  <meta property="og:title" content="Kindly에서 마음이 도착했어요">
+  <meta property="og:description" content="다정한 말과 사람이 모이는 곳, Kindly">
+  <meta property="og:image" content="https://cumulus.team/kindly/img/og.png">
+  <style>
+    :root {
+      --canvas: #FFF9F3;
+      --surface: #FFFFFF;
+      --ink: #2A211C;
+      --muted: #75675E;
+      --accent: #C93A26;
+      --line: #F0E2D6;
+      --grad-from: #FF9A5A;
+      --grad-to: #EC4A4F;
+      --space: clamp(16px, 5vw, 24px);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --canvas: #14110F; --surface: #1F1A17; --ink: #F6EDE6; --muted: #B5A69B; --accent: #FF8A6B; --line: #332A25; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--canvas); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main { width: 100%; max-width: 460px; margin: 0 auto; padding: 20px var(--space) 44px; text-align: center; }
+    .brand { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 22px; color: var(--accent); font-weight: 800; font-size: 1.0625rem; text-decoration: none; }
+    .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    h1 { margin: 0 0 18px; font-family: "Iowan Old Style", "Apple SD Gothic Neo", "Noto Serif KR", ui-serif, Georgia, serif; font-size: clamp(1.375rem, 6vw, 1.625rem); font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+    .card { display: block; width: 100%; max-height: 68svh; object-fit: contain; border-radius: 22px; background: var(--surface); box-shadow: 0 1px 0 var(--line), 0 18px 40px -22px rgba(120, 60, 30, .45); }
+    .card[hidden] { display: none; }
+    .lead { margin: 22px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+    .cta {
+      display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; margin-top: 18px; padding: 14px 18px;
+      border-radius: 999px; background: linear-gradient(135deg, var(--grad-from), var(--grad-to)); color: #fff; font-size: 1.125rem; font-weight: 800; text-decoration: none;
+      box-shadow: 0 12px 24px -14px rgba(236, 74, 79, .9); transition: transform .15s ease, opacity .15s ease;
+    }
+    .cta:active { transform: scale(.98); opacity: .9; }
+    .cta:focus-visible, .links a:focus-visible, .brand:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .links { display: flex; justify-content: center; gap: 18px; margin-top: 30px; font-size: .875rem; }
+    .links a { color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { .cta { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/kindly/"><img src="/kindly/img/apple-touch-icon.png" alt="" width="28" height="28">Kindly 카인들리</a>
+    <h1 id="title">다정한 마음이 도착했어요</h1>
+    <img class="card" id="card" alt="Kindly에서 받은 문장 카드" hidden>
+    <p class="lead">Kindly에서 매일 한 문장을 받아 보고,<br>오늘의 마음을 한 줄 남겨 보세요.</p>
+    <a class="cta" id="cta" href="/kindly/">Kindly 알아보기</a>
+    <nav class="links" aria-label="안내">
+      <a href="/kindly/">앱 소개</a>
+      <a href="/kindly/privacy/">개인정보 처리방침</a>
+      <a href="/kindly/support/">문의</a>
+    </nav>
+  </main>
+  <script src="/kindly/card/card.js"></script>
+</body>
+</html>
