@@ -14,7 +14,7 @@ alternates:
 
 # Kindly Privacy Policy
 
-Effective: October 18, 2026 (restriction records, privacy officer, destruction, security measures and remedies added)
+Effective: December 3, 2026 (Send with KakaoTalk added: images you send are delivered and kept by Kakao Corp.)
 
 Kindly ("the app") does not collect information that directly identifies you, such as your name, email address or phone number. The app creates an anonymous account on each device, without sign-up, to run the community, and collects error reports and anonymous usage statistics to keep the app stable and improve it.
 
@@ -63,6 +63,7 @@ We do not collect:
 | Supabase Inc. | Republic of Korea (stored in the Seoul region) | Community data in section 1 | Server hosting |
 | TypeSafe AI | Countries where the provider's servers are located | Text of submitted posts | Automated review |
 | Google LLC (privacy@google.com) | The United States and other countries where Google operates data centers | Error reports and usage statistics in section 1 | Crash reporting and analytics |
+| Kakao Corp. | Republic of Korea | Images you send with "Send with KakaoTalk" | Delivering the KakaoTalk share message |
 
 - When and how: while you use the app, over encrypted connections
 - Retention: as in section 3
@@ -82,6 +83,8 @@ The app does not ask for camera, photos, location, contacts or notification perm
 ## 8. Sharing
 
 Tapping Share opens your device's share sheet. Quote images go only to the app or person you choose, and are then handled under that service's privacy policy.
+
+If you choose Send with KakaoTalk, the image you send (a quote, or a post you picked, drawn as an image) is uploaded to Kakao Corp.'s servers and shown in the KakaoTalk message and on the Kindly card page (cumulus.team/kindly/card/). Kakao keeps the image for up to 100 days and then deletes it automatically. The image address is given only to the people you send it to, but anyone who has the address can view the image. Nothing is sent unless you tap Send with KakaoTalk, and no other data such as your anonymous account ID is sent with it.
 
 ## 9. Sending feedback
 
