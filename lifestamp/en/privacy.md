@@ -14,7 +14,7 @@ Lifestamp ("the app") does not collect information that directly identifies you,
 | Type | What is collected | Purpose | Service |
 |---|---|---|---|
 | Error reports | Error logs when the app crashes or hits an error, device model, OS version, app version, a random installation ID, session information, network connection type, memory and storage usage, screen orientation, and app-usage events just before the error | Finding and fixing bugs | Firebase Crashlytics |
-| Usage statistics | Screen views and feature events (for example: taking a photo, choosing a stamp style, sharing), a randomly generated app installation ID, device and OS information, approximate region estimated from your IP address (the IP address itself is not stored) | Understanding how features are used and improving the app | Google Analytics for Firebase |
+| Usage statistics | Screen views and feature events (for example: taking a photo, importing a photo, choosing a stamp style, sharing), a randomly generated app installation ID, device and OS information, approximate region estimated from your IP address (the IP address itself is not stored) | Understanding how features are used and improving the app | Google Analytics for Firebase |
 
 On Android, the error details in a report contain only the exception type (class name) and the code location (stack trace). They do not contain error message text, file paths, photos, photo capture times or locations.
 
@@ -27,6 +27,8 @@ We do not collect:
 ## 2. Information stored on your device
 
 - Photos taken in the app (original, stamped photo and thumbnail) and their capture time are kept only in the app's storage on your device.
+- Photos you choose with Import Photos (iPhone and Android, from version 1.1.0) are processed only on your device and are never sent anywhere. The original file of each chosen photo is kept as it is in the app's storage, together with the information inside it (such as capture time and capture location), and the stamp shows that photo's capture time.
+- Stamped photos (the ones you share or save to the Photos app) contain no location data (iPhone and Android, from version 1.1.0). Even if an imported original contains a capture location, it is not copied to the stamped photo.
 - The weather at the time of each photo (condition and temperature) is stored with the photo's record on your device. Your location is not stored.
 - Your last stamp style, aspect ratio, and the "Auto-Save to Photos" and "Show Weather on Stamp" settings are stored on your device.
 - On iPhone, if you use iPhone backup (iCloud Backup or a computer backup), the app's storage is included in your backup. Backups are managed by Apple and you; we cannot access them.
@@ -62,6 +64,7 @@ To get the weather for your stamp, the app sends your approximate location to Op
 
 - Camera: used to take photos and show the stamp preview on screen.
 - Add to Photos (iPhone): used to save stamped photos to the Photos app. The app cannot read or change existing photos in Photos (add-only access). You can turn off auto-save in the app's settings.
+- Import Photos (iPhone and Android, from version 1.1.0): the app receives only the photos you choose in the system photo picker (the iOS photo picker or the Android photo picker). It does not ask for access to your photo library and cannot see photos you did not choose.
 - Saving to the gallery (Android): stamped photos are saved to the gallery (Pictures/Lifestamp). No photo or storage permission is needed and the app does not read existing photos. You can turn off auto-save in the app's settings.
 - Location (while using the app): used to add the current weather to your stamp, based on your approximate location. On Android the app asks only for approximate location, never precise location. No location data is added to your photos. If you don't allow it, or turn off "Show Weather on Stamp" in settings, photos are stamped without weather and your location is not used.
 

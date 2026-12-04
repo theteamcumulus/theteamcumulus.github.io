@@ -23,13 +23,22 @@ Yes. Open the photo in the gallery and tap Change Stamp to pick another style or
 Tap the ratio button (9:16) at the top left of the camera screen to cycle through 9:16, 4:5, 1:1, and 3:4. The default 9:16 fits Instagram Stories exactly, and the stamp sits slightly inward so the story controls at the top and bottom don't cover it.
 
 **Which time does the stamp use?**
-The date, time and time zone of your device at the moment you press the shutter.
+For photos taken in the app, the date, time and time zone of your device at the moment you press the shutter. For imported photos, the capture date and time recorded in the photo (see below).
 
 **What happens when I shoot in landscape?**
 Turn your device (iPhone or Android) sideways and the stamp rotates to match the photo. The app's screen itself stays in portrait.
 
 **Can I add a stamp to photos already in the Photos app?**
-No. To record the exact moment of capture, Lifestamp only stamps photos taken in the app.
+Yes (iPhone and Android, from version 1.1.0). Tap Import Photos at the top right of the gallery screen and choose photos (up to 20 at a time). Each one is stamped with the date and time it was taken. No photo library permission is needed, and only the photos you choose are processed, on your device. The photos in the Photos app are not changed, and you can pick another stamp style afterwards with Change Stamp.
+
+**An imported photo was stamped with today's date.**
+Photos with no recorded capture date, such as screenshots or photos received in a messaging app, are stamped with the date and time you imported them. When the import finishes, the app tells you how many photos that applied to. You can't edit the date yourself yet.
+
+**I adjusted the date in the Photos app, but the stamp shows the original date.**
+A date changed with "Adjust Date & Time" in the Photos app is not written into the photo file, so Lifestamp can't see it. The stamp shows the original capture date and time recorded in the file.
+
+**Is the capture location shared when I share an imported photo?**
+No. Stamped photos contain no location data (iPhone and Android, from version 1.1.0). Even if the original you imported contains a capture location, it is not copied to the stamped photo you share or save to the Photos app. The original file is kept as it is, only inside the app.
 
 **I deleted a photo in the app, but it's still in Photos.**
 On iPhone, Lifestamp can only add photos to the Photos app, so it can't delete the copy there. Please delete it in Photos. On Android, the copy saved to your gallery is not deleted by the app either, so delete it in the gallery.
@@ -103,7 +112,7 @@ contact@cumulus.team — you can also use Settings > Send Feedback on the camera
       "name": "Which time does the stamp use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The date, time and time zone of your device at the moment you press the shutter."
+        "text": "For photos taken in the app, the date, time and time zone of your device at the moment you press the shutter. For imported photos, the capture date and time recorded in the photo (see below)."
       }
     },
     {
@@ -119,7 +128,31 @@ contact@cumulus.team — you can also use Settings > Send Feedback on the camera
       "name": "Can I add a stamp to photos already in the Photos app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. To record the exact moment of capture, Lifestamp only stamps photos taken in the app."
+        "text": "Yes (iPhone and Android, from version 1.1.0). Tap Import Photos at the top right of the gallery screen and choose photos (up to 20 at a time). Each one is stamped with the date and time it was taken. No photo library permission is needed, and only the photos you choose are processed, on your device. The photos in the Photos app are not changed, and you can pick another stamp style afterwards with Change Stamp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "An imported photo was stamped with today's date.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Photos with no recorded capture date, such as screenshots or photos received in a messaging app, are stamped with the date and time you imported them. When the import finishes, the app tells you how many photos that applied to. You can't edit the date yourself yet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I adjusted the date in the Photos app, but the stamp shows the original date.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A date changed with \"Adjust Date & Time\" in the Photos app is not written into the photo file, so Lifestamp can't see it. The stamp shows the original capture date and time recorded in the file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the capture location shared when I share an imported photo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Stamped photos contain no location data (iPhone and Android, from version 1.1.0). Even if the original you imported contains a capture location, it is not copied to the stamped photo you share or save to the Photos app. The original file is kept as it is, only inside the app."
       }
     },
     {
