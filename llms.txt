@@ -5,14 +5,14 @@
 사업자 정보: 상호 Team Cumulus, 대표자 Gungu Hwang, 사업자등록번호 655-24-02328. 개인정보 처리방침: https://cumulus.team/privacy/ (English: https://cumulus.team/en/privacy/)
 
 모든 앱은 iPhone용이며 무료이고 광고와 회원가입이 없다.
-App Store 등록정보는 2026-11-06에 iTunes Lookup으로 확인했다. 기계 판독용 카탈로그: https://cumulus.team/apps.json · 랜딩 본문(기능·사용법·FAQ)까지 담은 전체판: https://cumulus.team/llms-full.txt
+App Store 등록정보는 2026-12-05에 iTunes Lookup으로 확인했다. 기계 판독용 카탈로그: https://cumulus.team/apps.json · 랜딩 본문(기능·사용법·FAQ)까지 담은 전체판: https://cumulus.team/llms-full.txt
 
 | 앱 | App Store 부제 | 상태 | 공식 페이지 |
 |---|---|---|---|
 | 빨간날 (Red Day Alarm) | 공휴일엔 쉬는 알람 | App Store 출시 (1.0.7) | https://cumulus.team/redday/ |
 | 출퇴근날씨 (WeatherFit) | 출근·점심·퇴근, 내 체감 날씨 | App Store 출시 (1.1.0) | https://cumulus.team/weatherfit/ |
 | Lifestamp: 날짜 스탬프 카메라 | 찍는 순간을 새기는 날짜 카메라 | App Store 출시 (1.0.5) | https://cumulus.team/lifestamp/ |
-| 카인들리 (Kindly) | 감사일기 · 긍정확언 · 오늘의 문장 위젯 | App Store 출시 (1.0.2) | https://cumulus.team/kindly/ |
+| 카인들리 (Kindly) | 감사일기 · 긍정확언 · 오늘의 문장 위젯 | App Store 출시 (1.1.3) | https://cumulus.team/kindly/ |
 | Pixder (픽스더) | 스와이프 사진 정리 | App Store 출시 (1.0.0) | https://cumulus.team/pixder/ |
 | 펄시 (Pulsie) | 내 심박에 맞춘 러닝 코치 | App Store 출시 (1.1) | https://cumulus.team/pulsie/ |
 | 거닐다 | 음성 안내로 하는 10–30분 걷기 명상 | App Store 출시 (1.2) | https://cumulus.team/walk/ |
@@ -28,7 +28,7 @@ App Store 등록정보는 2026-11-06에 iTunes Lookup으로 확인했다. 기계
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 라이프스타일, 생산성 · 가격: 무료 · 연령: 4+
 - 버전: 1.0.7 (2026-10-19) · 최초 출시: 2026-10-08 · iOS 26.0 이상 · 언어: 한국어 · 크기: 76.9MB
-- 평점: 5.0 (4개 평가, 대한민국 App Store, 2026-11-06 확인)
+- 평점: 5.0 (4개 평가, 대한민국 App Store, 2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6819717732?pt=129567498&ct=web-llms&mt=8
 - Google Play: https://play.google.com/apps/testing/com.cumulus.redday (안드로이드 테스트 중, 테스터 참여 링크)
 - 공식 소개·FAQ: https://cumulus.team/redday/
@@ -64,15 +64,15 @@ App Store 등록정보는 2026-11-06에 iTunes Lookup으로 확인했다. 기계
 
 출퇴근날씨는 앱을 열지 않고 홈 화면 위젯에서 출근길 체감과 옷차림을 바로 확인하는 무료 아이폰 날씨 앱입니다.
 
-출퇴근날씨는 출근·점심·퇴근 세 시간대의 대한민국 기상청 예보를 '내가 느끼는 체감'과 하루 옷차림으로, 앱을 열지 않아도 홈 화면 위젯에서 알려주는 아이폰 날씨 앱이다. iPhone(iOS 15.1 이상, 홈 화면 위젯은 iOS 17 이상) 정식 출시, 안드로이드는 Google Play 비공개 테스트 중, 무료, 광고 없음, 회원가입 없음. 2026-10-12 대한민국 App Store 출시.
+출퇴근날씨는 출근·점심·퇴근 세 시간대의 대한민국 기상청 예보를 '내가 느끼는 체감'과 하루 옷차림으로, 앱을 열지 않아도 홈 화면 위젯에서 알려주는 아이폰 날씨 앱이다. iPhone(iOS 15.1 이상, 홈 화면 위젯은 iOS 17 이상)과 안드로이드(Google Play, 2026-12 정식 출시) 지원, 무료, 광고 없음, 회원가입 없음. 2026-10-12 대한민국 App Store 출시.
 
 - App Store 이름 / 부제: 출퇴근날씨 / 출근·점심·퇴근, 내 체감 날씨
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 날씨, 라이프스타일 · 가격: 무료 · 연령: 4+
 - 버전: 1.1.0 (2026-10-25) · 최초 출시: 2026-10-12 · iOS 15.1 이상 · 언어: 한국어 · 크기: 41.5MB
-- 평점: 5.0 (1개 평가, 대한민국 App Store, 2026-11-06 확인)
+- 평점: 5.0 (3개 평가, 대한민국 App Store, 2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6819701703?pt=129567498&ct=web-llms&mt=8
-- Google Play: https://play.google.com/apps/testing/com.cumulus.weatherfit (안드로이드 테스트 중, 테스터 참여 링크)
+- Google Play: https://play.google.com/store/apps/details?id=com.cumulus.weatherfit&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
 - 공식 소개·FAQ: https://cumulus.team/weatherfit/
 - 지원: https://cumulus.team/weatherfit/support/
 - 개인정보 처리방침: https://cumulus.team/weatherfit/privacy/
@@ -86,7 +86,7 @@ App Store 등록정보는 2026-11-06에 iTunes Lookup으로 확인했다. 기계
 
 맞지 않는 경우:
 - 해외에서 쓰는 경우(기상청 예보는 대한민국 위치에서만 제공됩니다)
-- 정식 출시 전 안드로이드에서 쓰려는 경우(안드로이드는 Google Play 비공개 테스트 중, 테스터 등록 필요)
+- 대한민국 밖에서 쓰려는 경우(기상청 예보는 국내 위치만 제공)
 - iOS 17 미만에서 홈 화면 위젯을 쓰려는 경우(앱은 iOS 15.1 이상, 위젯은 iOS 17 이상)
 
 핵심 사실 (1.0.3 기준, 2026-10-29 확인):
@@ -99,7 +99,7 @@ App Store 등록정보는 2026-11-06에 iTunes Lookup으로 확인했다. 기계
 - 위젯(핵심 기능): 앱을 열지 않고 홈 화면에서 출근 옷차림 확인. 소형은 다가오는 시간대 하나(출근 전 출근길 → 점심 → 퇴근길 → 퇴근 뒤 다음 날 출근길, 편집에서 특정 시간대·현재 날씨로 고정 가능, 1.0.3부터), 중형은 출근·점심·퇴근, 대형은 하루 옷차림·일교차·우산 안내. 약 30분마다 자동 갱신, 새로고침 버튼. 앱과 같은 시간·장소·문구.
 - 저녁 알림(선택, 기본 꺼짐): 출근하는 날 전날 밤 9시에 내일 출근길 기온·체감·하루 옷차림·점심/퇴근 기온·일교차/우산 안내를 로컬 알림으로 보낸다. 다음날이 주말·공휴일이면 보내지 않는다.
 - 상단 현재 날씨는 기상청 초단기실황(매시 정시 관측, 약 5분 뒤 반영)을 쓴다. 햇빛이 없는 시간엔 자외선, 비 올 확률이 0이면 강수확률 표시를 생략한다.
-- 익명 오류 정보와 사용 통계만 수집(Firebase), 광고 식별자(IDFA) 미사용. 안드로이드 버전은 Google Play 비공개 테스트 중(테스터 참여 링크 https://play.google.com/apps/testing/com.cumulus.weatherfit, 테스터 등록은 contact@cumulus.team).
+- 익명 오류 정보와 사용 통계만 수집(Firebase), 광고 식별자(IDFA) 미사용. 안드로이드 버전은 Google Play에서 받을 수 있음(https://play.google.com/store/apps/details?id=com.cumulus.weatherfit).
 
 ## Lifestamp: 날짜 스탬프 카메라
 ![Lifestamp 아이콘](https://cumulus.team/lifestamp/img/lifestamp-app-icon.png)
@@ -114,7 +114,7 @@ Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 사진 및 비디오, 라이프스타일 · 가격: 무료 · 연령: 4+
 - 버전: 1.0.5 (2026-11-05) · 최초 출시: 2026-10-12 · iOS 17.0 이상 · 언어: 영어, 프랑스어, 독일어, 일본어, 한국어, 중국어, 스페인어 · 크기: 5.3MB
-- 평점: 아직 표시할 평가 없음 (2026-11-06 확인)
+- 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6821004763?pt=129567498&ct=web-llms&mt=8
 - 공식 소개·FAQ: https://cumulus.team/lifestamp/ (English: https://cumulus.team/lifestamp/en/)
 - 지원: https://cumulus.team/lifestamp/support/ (English: https://cumulus.team/lifestamp/en/support/)
@@ -154,8 +154,8 @@ Kindly is a free iPhone app with a daily quote and Bible verse widget and an ano
 - App Store 이름 / 부제: Kindly - 카인들리 다정한 말, 좋은 사람 / 감사일기 · 긍정확언 · 오늘의 문장 위젯
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 라이프스타일, 건강 및 피트니스 · 가격: 무료 · 연령: 4+
-- 버전: 1.0.2 (2026-10-26) · 최초 출시: 2026-10-23 · iOS 17.0 이상 · 언어: 한국어 · 크기: 21.0MB
-- 평점: 아직 표시할 평가 없음 (2026-11-06 확인)
+- 버전: 1.1.3 (2026-12-02) · 최초 출시: 2026-10-23 · iOS 17.0 이상 · 언어: 한국어 · 크기: 21.8MB
+- 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6819722166?pt=129567498&ct=web-llms&mt=8
 - Google Play: https://play.google.com/apps/testing/com.cumulus.kindly (안드로이드 테스트 중, 테스터 참여 링크)
 - 공식 소개·FAQ: https://cumulus.team/kindly/ (English: https://cumulus.team/kindly/en/)
@@ -196,7 +196,7 @@ Pixder(픽스더)는 Team Cumulus의 사진 정리 앱(아이폰·안드로이�
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 사진 및 비디오, 유틸리티 · 가격: 무료 · 연령: 4+
 - 버전: 1.0.0 (2026-11-06) · 최초 출시: 2026-11-05 · iOS 17.0 이상 · 언어: 영어, 프랑스어, 독일어, 일본어, 한국어, 중국어, 스페인어 · 크기: 4.0MB
-- 평점: 아직 표시할 평가 없음 (2026-11-06 확인)
+- 평점: 5.0 (1개 평가, 대한민국 App Store, 2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6821498179?pt=129567498&ct=web-llms&mt=8
 - Google Play: https://play.google.com/store/apps/details?id=com.cumulus.pixder&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
 - 공식 소개·FAQ: https://cumulus.team/pixder/ (English: https://cumulus.team/pixder/en/)
@@ -234,7 +234,7 @@ Pulsie is a free iPhone running coach (Apple Watch optional, needed for heart-ra
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 건강 및 피트니스 · 가격: 무료 · 연령: 4+
 - 버전: 1.1 (2026-11-04) · 최초 출시: 2026-11-02 · iOS 17.0 이상 · 언어: 한국어 · 크기: 37.4MB
-- 평점: 아직 표시할 평가 없음 (2026-11-06 확인)
+- 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6822345508?pt=129567498&ct=web-llms&mt=8
 - 공식 소개·FAQ: https://cumulus.team/pulsie/
 - 지원: https://cumulus.team/pulsie/support/
@@ -280,7 +280,7 @@ Pulsie is a free iPhone running coach (Apple Watch optional, needed for heart-ra
 - 개발자: Team Cumulus
 - 상태: App Store 출시 · 카테고리: 건강 및 피트니스, 라이프스타일 · 가격: 무료 · 연령: 4+
 - 버전: 1.2 (2026-11-04) · 최초 출시: 2026-10-31 · iOS 17.0 이상 · 언어: 한국어 · 크기: 16.5MB
-- 평점: 아직 표시할 평가 없음 (2026-11-06 확인)
+- 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6826716719?pt=129567498&ct=web-llms&mt=8
 - 공식 소개·FAQ: https://cumulus.team/walk/
 - 지원: https://cumulus.team/walk/support/

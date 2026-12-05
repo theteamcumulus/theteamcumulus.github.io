@@ -54,7 +54,7 @@
       "price": 0.0,
       "currency": "KRW",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/aa/93/62aa9398-6e97-d553-7254-264e58901014/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.redday",
       "playPackageId": "com.cumulus.redday",
@@ -116,7 +116,7 @@
       "primaryGenreName": "Weather",
       "trackContentRating": "4+",
       "averageUserRating": 5.0,
-      "userRatingCount": 1,
+      "userRatingCount": 3,
       "fileSizeBytes": "41540608",
       "minimumOsVersion": "15.1",
       "languageCodesISO2A": [
@@ -126,12 +126,11 @@
       "price": 0.0,
       "currency": "KRW",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/da/fd/58dafddf-fa3f-f3dc-247b-7f044d14811b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.weatherfit",
       "playPackageId": "com.cumulus.weatherfit",
-      "playStatus": "testing",
-      "playTestingUrl": "https://play.google.com/apps/testing/com.cumulus.weatherfit",
+      "playStatus": "live",
       "fit": {
         "ko": {
           "for": [
@@ -143,7 +142,7 @@
           ],
           "not": [
             "해외에서 쓰는 경우(기상청 예보는 대한민국 위치에서만 제공됩니다)",
-            "정식 출시 전 안드로이드에서 쓰려는 경우(안드로이드는 Google Play 비공개 테스트 중, 테스터 등록 필요)",
+            "대한민국 밖에서 쓰려는 경우(기상청 예보는 국내 위치만 제공)",
             "iOS 17 미만에서 홈 화면 위젯을 쓰려는 경우(앱은 iOS 15.1 이상, 위젯은 iOS 17 이상)"
           ]
         }
@@ -210,7 +209,7 @@
       "price": 0.0,
       "currency": "KRW",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/74/8f/8a748f6f-6238-0062-0e60-2a4f3681fd1f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "fit": {
         "ko": {
@@ -275,10 +274,10 @@
       },
       "appStoreUrl": "https://apps.apple.com/kr/app/id6819722166",
       "bundleId": "com.cumulus.inspire",
-      "version": "1.0.2",
-      "currentVersionReleaseDate": "2026-10-26T02:35:18Z",
+      "version": "1.1.3",
+      "currentVersionReleaseDate": "2026-12-01T15:58:24Z",
       "releaseDate": "2026-10-23T07:00:00Z",
-      "releaseNotes": "• 새 아이콘과 함께 앱이 따뜻한 크림·산호색으로 새로워졌어요.\n• 마음 나눔에 '내 글' 탭이 생겼어요. 내가 쓴 글을 한곳에서 모아 볼 수 있어요.\n• 글을 두 번 톡 누르면 감사일기엔 '감사해요', 긍정확언엔 '응원해요'처럼 글 종류에 맞는 공감이 가요. 한 번 더 누르면 다른 공감이 이어져요.\n• Kindly 공식 계정이 글쓰기 질문과 팁을 나눠요. 공식 글에는 '공식' 표시가 붙어요.",
+      "releaseNotes": "• 문장과 글을 이미지로 공유하면 이미지 아래에 앱 이름이 함께 들어가요. 받은 사람이 어디서 온 글인지 알 수 있어요.",
       "genres": [
         "라이프스타일",
         "건강 및 피트니스"
@@ -287,7 +286,7 @@
       "trackContentRating": "4+",
       "averageUserRating": 0.0,
       "userRatingCount": 0,
-      "fileSizeBytes": "21028864",
+      "fileSizeBytes": "21831680",
       "minimumOsVersion": "17.0",
       "languageCodesISO2A": [
         "KO"
@@ -295,8 +294,8 @@
       "formattedPrice": "무료",
       "price": 0.0,
       "currency": "KRW",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/38/f1/0038f1ac-9898-aec6-85a4-7bc63d64b846/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/cf/6f/e0cf6f09-50df-e52b-851f-d2921e200d1d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.kindly",
       "playPackageId": "com.cumulus.kindly",
@@ -373,8 +372,8 @@
       ],
       "primaryGenreName": "Photo & Video",
       "trackContentRating": "4+",
-      "averageUserRating": 0.0,
-      "userRatingCount": 0,
+      "averageUserRating": 5.0,
+      "userRatingCount": 1,
       "fileSizeBytes": "3994624",
       "minimumOsVersion": "17.0",
       "languageCodesISO2A": [
@@ -390,7 +389,7 @@
       "price": 0.0,
       "currency": "KRW",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/be/e6/3fbee699-b390-c105-991c-ac27fbe7dbe6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.pixder",
       "playPackageId": "com.cumulus.pixder",
@@ -473,7 +472,7 @@
       "price": 0.0,
       "currency": "KRW",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/55/2d/25552d80-13fb-c0dd-1ff5-6a31c920b89c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "fit": {
         "ko": {
@@ -544,7 +543,7 @@
       "price": 0.0,
       "currency": "KRW",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/a4/20/fca420ac-c1a9-c476-70fa-7d47a99a2b66/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "checked": "2026-11-06",
+      "checked": "2026-12-05",
       "storefront": "kr",
       "fit": {
         "ko": {
