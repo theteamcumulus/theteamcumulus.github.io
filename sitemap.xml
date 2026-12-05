@@ -18,7 +18,7 @@ layout: null
   </url>
   <url><loc>https://cumulus.team/privacy/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://cumulus.team/en/privacy/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://cumulus.team/weatherfit/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://cumulus.team/weatherfit/</loc><lastmod>2026-11-27</lastmod>
     <image:image><image:loc>https://cumulus.team/weatherfit/img/weatherfit-app-icon.png</image:loc></image:image>
     <image:image><image:loc>https://cumulus.team/weatherfit/img/screen-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://cumulus.team/weatherfit/img/screen-02.jpg</image:loc></image:image>
@@ -79,6 +79,14 @@ layout: null
   </url>
   <url><loc>https://cumulus.team/pixder/support/</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://cumulus.team/pixder/privacy/</loc><lastmod>2026-10-13</lastmod></url>
+  <url><loc>https://cumulus.team/songbook/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://cumulus.team/songbook/img/songbook-app-icon.png</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/songbook/img/screen-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/songbook/img/screen-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/songbook/img/screen-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/songbook/img/screen-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/songbook/img/screen-05.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://cumulus.team/songbook/privacy/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://cumulus.team/pixder/en/</loc><lastmod>2026-11-06</lastmod>
     <image:image><image:loc>https://cumulus.team/pixder/img/pixder-app-icon.png</image:loc></image:image>

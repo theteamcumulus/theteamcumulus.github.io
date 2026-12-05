@@ -62,8 +62,8 @@ permalink: /
     {
       "@type": "ItemList",
       "@id": "https://cumulus.team/#apps",
-      "name": "Team Cumulus iPhone 앱",
-      "numberOfItems": 7,
+      "name": "Team Cumulus 앱",
+      "numberOfItems": 8,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,6 +141,17 @@ permalink: /
             "url": "https://cumulus.team/walk/",
             "image": "https://cumulus.team/walk/img/walk-app-icon.png"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "MobileApplication",
+            "@id": "https://cumulus.team/songbook/#app",
+            "name": "노래번호",
+            "url": "https://cumulus.team/songbook/",
+            "image": "https://cumulus.team/songbook/img/songbook-app-icon.png"
+          }
         }
       ]
     }
@@ -167,6 +178,7 @@ permalink: /
     .contact { margin:0; font-size:.9375rem; color:var(--sub); }
     main section { padding:32px 0 40px; }
     h2 { font-size:1.375rem; margin:0 0 4px; }
+    h2.h-next { margin-top:36px; }
     .section-sub { margin:0 0 12px; color:var(--sub); font-size:.9375rem; }
     .as-app .as-meta-line { color:var(--sub); }
     .as-app .as-links { font-size:.875rem; }
@@ -230,8 +242,8 @@ header.hero :focus-visible{outline-color:#fff;box-shadow:0 0 0 6px rgba(0,0,0,.6
     <div class="wrap">
       <p class="kicker">iPhone 앱 개발자</p>
       <h1 class="brandmark"><img src="/assets/logo-168.png" width="56" height="56" alt="">Team Cumulus</h1>
-      <p class="intro">Team Cumulus가 만든 iPhone 앱의 공식 안내 페이지입니다. 앱마다 소개·자주 묻는 질문, 지원, 개인정보 처리방침을 모아 두었습니다.</p>
-      <ul class="principles" aria-label="모든 앱 공통">
+      <p class="intro">Team Cumulus가 만든 앱의 공식 안내 페이지입니다. 앱마다 소개·자주 묻는 질문, 지원, 개인정보 처리방침을 모아 두었습니다.</p>
+      <ul class="principles" aria-label="iPhone 앱 공통">
         <li>iPhone</li><li>무료</li><li>광고 없음</li><li>회원가입 없음</li>
       </ul>
       <p class="contact">문의 <a href="mailto:contact@cumulus.team">contact@cumulus.team</a></p>
@@ -241,7 +253,7 @@ header.hero :focus-visible{outline-color:#fff;box-shadow:0 0 0 6px rgba(0,0,0,.6
   <main>
     <section aria-labelledby="h-apps">
       <div class="wrap">
-        <h2 id="h-apps">앱</h2>
+        <h2 id="h-apps">iPhone 앱</h2>
         <!-- appstore:hub-apps:start -->
         <ul class="as-apps">
           <li class="as-app">
@@ -296,6 +308,18 @@ header.hero :focus-visible{outline-color:#fff;box-shadow:0 0 0 6px rgba(0,0,0,.6
         </ul>
         <p class="as-src">App Store 정보 확인: <time datetime="2026-12-05">2026년 12월 5일</time></p>
         <!-- appstore:hub-apps:end -->
+        <!-- appstore:hub-android:start -->
+        <h2 id="h-android" class="h-next">안드로이드 전용 앱</h2>
+        <ul class="as-apps">
+          <li class="as-app">
+            <img class="as-icon" src="/songbook/img/songbook-app-icon.png" width="64" height="64" alt="">
+            <h3><a href="/songbook/">노래번호</a></h3>
+            <p>제목만 말하면 노래방 번호를 크게</p>
+            <p class="as-meta-line">음악/오디오 · 무료 · 광고 있음 · 안드로이드 전용</p>
+            <p class="as-links"><a href="https://play.google.com/store/apps/details?id=com.cumulus.songbook&amp;referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-hub" rel="noopener">Google Play에서 보기</a> · <a href="/songbook/privacy/">개인정보 처리방침</a></p>
+          </li>
+        </ul>
+        <!-- appstore:hub-android:end -->
       </div>
     </section>
   </main>

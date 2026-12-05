@@ -2,7 +2,7 @@
   "publisher": "Team Cumulus",
   "url": "https://cumulus.team/",
   "email": "contact@cumulus.team",
-  "note": "App Store fields use iTunes Search API (Lookup) names. Ratings are from the storefront noted in \"storefront\" on the \"checked\" date.",
+  "note": "App Store fields use iTunes Search API (Lookup) names. Ratings are from the storefront noted in \"storefront\" on the \"checked\" date. Entries with \"platform\": \"android\" are Android-only apps (Google Play, no App Store listing).",
   "apps": [
     {
       "slug": "redday",
@@ -558,6 +558,53 @@
             "자연음 배경이나 긴 강의형 명상을 원하는 경우(짧은 문장 안내만 있고, 음악은 Spotify 같은 음악 앱과 함께 씁니다)",
             "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
             "iOS 17 미만 아이폰"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "songbook",
+      "status": "live",
+      "platform": "android",
+      "trackName": "노래번호",
+      "names": {
+        "ko": "노래번호"
+      },
+      "subtitle": {
+        "ko": "제목만 말하면 노래방 번호를 크게"
+      },
+      "developer": "Team Cumulus",
+      "summary": {
+        "ko": "노래번호는 노래 제목이나 가수 이름을 적거나 말하면 금영 노래방 기기 번호를 화면 가득 크게 보여 주는 무료 안드로이드 앱입니다(글씨가 크고 단추가 넓은 어르신용, 검색 결과 아래 배너 광고 있음)."
+      },
+      "iconUrl": "https://cumulus.team/songbook/img/songbook-app-icon.png",
+      "landingUrls": {
+        "ko": "https://cumulus.team/songbook/"
+      },
+      "privacyUrls": {
+        "ko": "https://cumulus.team/songbook/privacy/"
+      },
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.songbook",
+      "playPackageId": "com.cumulus.songbook",
+      "playStatus": "live",
+      "minimumAndroidVersion": "8.0",
+      "languageCodesISO2A": [
+        "KO"
+      ],
+      "releaseDate": "2026-12-05",
+      "price": 0,
+      "containsAds": true,
+      "fit": {
+        "ko": {
+          "for": [
+            "노래방 책자의 작은 글씨가 잘 안 보이는 분",
+            "리모컨으로 누르기 전에 번호를 크게 보고 싶은 분",
+            "부모님 휴대폰에 쉬운 노래방 번호 앱을 깔아 드리고 싶은 분"
+          ],
+          "not": [
+            "태진(TJ) 노래방 번호가 필요한 경우(금영 번호만 보여 줍니다)",
+            "아이폰을 쓰는 경우(안드로이드 앱만 있습니다)",
+            "가사를 보고 싶은 경우(가사는 보여 주지 않습니다)"
           ]
         }
       }

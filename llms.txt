@@ -1,10 +1,10 @@
 # Team Cumulus
 
-> Team Cumulus가 만든 iPhone 앱의 공식 안내 페이지. 문의: contact@cumulus.team
+> Team Cumulus가 만든 앱(iPhone 앱과 안드로이드 전용 앱)의 공식 안내 페이지. 문의: contact@cumulus.team
 
 사업자 정보: 상호 Team Cumulus, 대표자 Gungu Hwang, 사업자등록번호 655-24-02328. 개인정보 처리방침: https://cumulus.team/privacy/ (English: https://cumulus.team/en/privacy/)
 
-모든 앱은 iPhone용이며 무료이고 광고와 회원가입이 없다.
+iPhone 앱은 모두 무료이고 광고와 회원가입이 없다. 안드로이드 전용 앱(노래번호)은 App Store에 없고, 광고 여부는 앱마다 아래에 적었다.
 App Store 등록정보는 2026-12-05에 iTunes Lookup으로 확인했다. 기계 판독용 카탈로그: https://cumulus.team/apps.json · 랜딩 본문(기능·사용법·FAQ)까지 담은 전체판: https://cumulus.team/llms-full.txt
 
 | 앱 | App Store 부제 | 상태 | 공식 페이지 |
@@ -16,6 +16,7 @@ App Store 등록정보는 2026-12-05에 iTunes Lookup으로 확인했다. 기계
 | Pixder (픽스더) | 스와이프 사진 정리 | App Store 출시 (1.0.0) | https://cumulus.team/pixder/ |
 | 펄시 (Pulsie) | 내 심박에 맞춘 러닝 코치 | App Store 출시 (1.1) | https://cumulus.team/pulsie/ |
 | 거닐다 | 음성 안내로 하는 10–30분 걷기 명상 | App Store 출시 (1.2) | https://cumulus.team/walk/ |
+| 노래번호 | 제목만 말하면 노래방 번호를 크게 | Google Play 출시 (안드로이드 전용) | https://cumulus.team/songbook/ |
 
 ## 빨간날 (Red Day Alarm)
 ![빨간날 아이콘](https://cumulus.team/redday/img/redday-app-icon.png)
@@ -310,3 +311,36 @@ Pulsie is a free iPhone running coach (Apple Watch optional, needed for heart-ra
 - 걷기 기록·설정은 iPhone에만 저장하고 iCloud 백업에 넣지 않는다. Watch에는 심박 안내에 필요한 값과 명상 걷기 설정만 기기끼리 보낸다. 서버·광고 SDK가 없고, 건강 데이터·정확한 위치·기분을 빼고 고른 길이·걸은 시간 범위·횟수 같은 사용 통계만 Firebase Analytics로 이용자와 연결하지 않고 모은다(1.1부터).
 - 의료 기기가 아니며 진단·치료에 쓸 수 없다. 처음 실행할 때 안전 안내와 심박수에 영향을 주는 약 복용 여부를 묻는다.
 - 안드로이드 버전은 없다.
+
+## 노래번호
+![노래번호 아이콘](https://cumulus.team/songbook/img/songbook-app-icon.png)
+
+노래번호는 노래 제목이나 가수 이름을 적거나 말하면 금영 노래방 기기 번호를 화면 가득 크게 보여 주는 무료 안드로이드 앱입니다(글씨가 크고 단추가 넓은 어르신용, 검색 결과 아래 배너 광고 있음).
+
+노래번호는 Team Cumulus의 안드로이드 전용 앱이다. 노래 제목이나 가수 이름을 적거나 말하면 금영 노래방 기기 번호를 찾아 화면 가득 크게 보여 준다. 글씨가 크고 누르는 곳이 넓은 어르신용 화면이다. 2026-12-05 Google Play 출시(대한민국). 안드로이드 8.0 이상, 무료, 회원가입 없음, 한국어.
+
+- Google Play 이름 / 한 줄 소개: 노래번호 / 제목만 말하면 노래방 번호를 크게
+- 개발자: Team Cumulus
+- 상태: Google Play 출시(2026-12-05, 대한민국) · 안드로이드 전용(App Store에 없음) · 카테고리: 음악/오디오 · 가격: 무료 · 광고 있음
+- 안드로이드 8.0 이상 · 언어: 한국어
+- Google Play: https://play.google.com/store/apps/details?id=com.cumulus.songbook&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
+- 공식 소개·FAQ: https://cumulus.team/songbook/
+- 개인정보 처리방침: https://cumulus.team/songbook/privacy/
+
+이런 분께 추천:
+- 노래방 책자의 작은 글씨가 잘 안 보이는 분
+- 리모컨으로 누르기 전에 번호를 크게 보고 싶은 분
+- 부모님 휴대폰에 쉬운 노래방 번호 앱을 깔아 드리고 싶은 분
+
+맞지 않는 경우:
+- 태진(TJ) 노래방 번호가 필요한 경우(금영 번호만 보여 줍니다)
+- 아이폰을 쓰는 경우(안드로이드 앱만 있습니다)
+- 가사를 보고 싶은 경우(가사는 보여 주지 않습니다)
+
+핵심 사실 (0.2.0 기준, 2026-12-05 확인):
+- 금영 노래방 기기 번호만 보여 준다. 태진(TJ) 번호는 없다.
+- 곡을 찾을 때마다 금영 노래방 공식 사이트 검색 결과에서 번호를 가져오므로 인터넷이 필요하다. 연결되지 않으면 전에 찾아 둔 결과(최근 검색 100개까지)를 보여 준다.
+- 제목으로 찾기, 가수 이름으로 찾기, 말로 찾기(휴대폰의 음성 인식 앱 사용, 앱은 녹음 권한이 없고 소리를 저장하지 않음), 내 애창곡(별표로 저장).
+- 광고: 검색 결과 목록 아래 배너 하나뿐(Google AdMob, 맞춤형 아님). 번호 큰 화면·애창곡 화면에는 광고가 없고 전면·영상 광고는 쓰지 않는다. '광고 없이 쓰기' 2,200원(한 번 결제)으로 끌 수 있다.
+- 가사는 읽거나 저장하거나 보여 주지 않는다. 회원가입·로그인·사용 통계 수집이 없다.
+- Team Cumulus의 다른 앱(광고 없음)과 달리 이 앱에는 광고가 있다.
