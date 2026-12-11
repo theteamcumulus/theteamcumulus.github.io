@@ -118,6 +118,13 @@ layout: null
   </url>
   <url><loc>https://cumulus.team/walk/support/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://cumulus.team/walk/privacy/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://cumulus.team/geumseul/</loc><lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://cumulus.team/geumseul/img/geumseul-app-icon.png</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/geumseul/img/screen-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/geumseul/img/screen-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/geumseul/img/screen-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cumulus.team/geumseul/img/screen-04.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://cumulus.team/geumseul/support/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://cumulus.team/geumseul/privacy/</loc><lastmod>2026-10-30</lastmod></url>
 </urlset>

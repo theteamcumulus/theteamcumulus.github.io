@@ -608,6 +608,53 @@
           ]
         }
       }
+    },
+    {
+      "slug": "geumseul",
+      "status": "live",
+      "platform": "android",
+      "trackName": "금슬",
+      "names": {
+        "ko": "금슬"
+      },
+      "subtitle": {
+        "ko": "커플·부부를 위한 사랑 습관"
+      },
+      "developer": "Team Cumulus",
+      "summary": {
+        "ko": "금슬은 만 19세 이상 커플과 부부가 하루 하나의 질문으로 대화를 시작하는 안드로이드 앱입니다. 각자 따로 답하고 둘 다 '예'라고 한 것만 함께 보며, '아니오'는 상대에게 보이지 않습니다(무료로 시작, 광고 없음, 프리미엄 구독 있음)."
+      },
+      "iconUrl": "https://cumulus.team/geumseul/img/geumseul-app-icon.png",
+      "landingUrls": {
+        "ko": "https://cumulus.team/geumseul/"
+      },
+      "privacyUrls": {
+        "ko": "https://cumulus.team/geumseul/privacy/"
+      },
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.geumseul",
+      "playPackageId": "com.cumulus.geumseul",
+      "playStatus": "live",
+      "minimumAndroidVersion": "7.0",
+      "languageCodesISO2A": [
+        "KO"
+      ],
+      "releaseDate": "2026-12-11",
+      "price": 0,
+      "containsAds": true,
+      "fit": {
+        "ko": {
+          "for": [
+            "오래 함께했지만 먼저 말 꺼내기 어려운 이야기가 있는 커플·부부",
+            "거절이 어색할까 봐 바람을 말하지 못한 분",
+            "하루 1분으로 둘만의 대화 습관을 만들고 싶은 분"
+          ],
+          "not": [
+            "두 사람 중 한 명이라도 아이폰을 쓰는 경우(지금은 안드로이드 앱만 있고, 두 사람 모두 설치해야 합니다)",
+            "만 19세 미만",
+            "전문 상담이나 치료가 필요한 경우(금슬은 상담을 대신하지 않습니다)"
+          ]
+        }
+      }
     }
   ]
 }
