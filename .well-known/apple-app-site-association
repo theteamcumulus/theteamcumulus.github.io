@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["M975UY5C4P.team.cumulus.geumseul"],
+        "components": [{ "/": "/geumseul/invite/*", "comment": "금슬 초대 링크" }, { "/": "/geumseul/invite", "comment": "금슬 초대 링크" }]
+      }
+    ]
+  }
+}
