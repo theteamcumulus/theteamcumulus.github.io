@@ -30,11 +30,11 @@ Drag the ruler left or right for large changes, or tap âˆ’/+ to change by 1 (30â
 **What does the number mean in 6/8?**
 In 6/8 an eighth note is one beat, and the tempo on screen counts eighth notes.
 
-**What is the tempo trainer?**
+**What is Speed Trainer?**
 It raises the tempo a little every few bars until it reaches a target tempo. Turn it on in Settings and choose how many bars, how much to raise, and the target. Changing the tempo yourself or applying a song starts again from the tempo you set.
 
-**How do I use My Songs?**
-Save the current tempo, time signature and subdivision with a song name, then tap the song later to apply those settings at once. It is meant for keeping the tempo your teacher set for each piece. Applying a song turns the tempo trainer off.
+**How do I use My Pieces?**
+Save the current tempo, time signature and subdivision with a song name, then tap the song later to apply those settings at once. It is meant for keeping the tempo your teacher set for each piece. Applying a song turns Speed Trainer off.
 
 **Does it keep playing with the screen off?**
 Yes. While playing, it continues when you turn the screen off or switch to another app such as a sheet-music app. On Android a notification with a stop button appears. It stops if earphones are unplugged or a call comes in.
@@ -43,7 +43,7 @@ Yes. While playing, it continues when you turn the screen off or switch to anoth
 There is only one small banner at the bottom of the screen, and there is currently no option to remove it. There are no full-screen or video ads, and ads make no sound.
 
 **My saved songs are gone.**
-Settings and My Songs are stored only on your device. They are removed when you delete the app and may return if you restore from a device backup.
+Settings and My Pieces are stored only on your device. They are removed when you delete the app and may return if you restore from a device backup.
 
 ## Contact
 

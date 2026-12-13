@@ -22,8 +22,8 @@ The app shows one Google AdMob banner at the bottom of the screen, and the ad SD
 
 ## 1. Information stored on your device
 
-- Metronome settings: tempo, time signature, subdivision, sound, first-beat accent, and tempo trainer settings
-- My songs: the song names you save, with each song's tempo, time signature and subdivision
+- Metronome settings: tempo, time signature, subdivision, sound, first-beat accent, and Speed Trainer settings
+- My Pieces: the piece names you save, with each song's tempo, time signature and subdivision
 
 This information stays in the app's storage and is not sent to us. If device backup is on (iCloud Backup, or Google backup on Android), it may be included in that backup, which is managed by Apple or Google and by you. It is removed when you delete the app.
 
