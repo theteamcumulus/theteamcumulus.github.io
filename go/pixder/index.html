@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixder 설치 바로가기</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://cumulus.team/pixder/">
+  <meta property="og:title" content="Pixder · 스와이프 사진 정리">
+  <meta property="og:image" content="https://cumulus.team/pixder/img/pixder-app-icon.png">
+  <script>
+  (function(){var ua=navigator.userAgent||'';var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);var isAndroid=/Android/.test(ua);
+    var m=/[?&]c=([a-z0-9-]{1,40})(&|$)/.exec(location.search);var ct=m?m[1]:'sns-instagram';
+    var src=(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];
+    var ios="https://apps.apple.com/kr/app/id6821498179", pkg="com.cumulus.pixder";
+    var iosUrl=ios?ios+'?pt=129567498&ct='+ct+'&mt=8':'';
+    var playUrl=pkg?'https://play.google.com/store/apps/details?id='+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=social&utm_campaign='+ct):'';
+    window.__go={ios:iosUrl,play:playUrl};
+    if(isIOS&&iosUrl){location.replace(iosUrl);}else if(isAndroid&&playUrl){location.replace(playUrl);}
+  })();
+  </script>
+  <style>
+    :root { --bg:#F6F4EF; --card:#fff; --text:#1B1B1F; --sub:#5C5C66; --line:#E4E1DA; --ink:#1B1B1F; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; background:var(--bg); color:var(--text); }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; line-height:1.5; -webkit-text-size-adjust:100%; }
+    main { max-width:480px; margin:0 auto; padding:32px 20px 40px; }
+    .btn { display:flex; align-items:center; justify-content:center; min-height:48px; border-radius:24px; font-size:16px; font-weight:700; text-decoration:none; padding:10px 18px; }
+    .primary { background:var(--ink); color:#fff; }
+    .secondary { border:1.5px solid var(--ink); color:var(--ink); }
+    .btn:active { opacity:.7; }
+    .btn:focus-visible, a:focus-visible { outline:3px solid #2F6FEB; outline-offset:2px; }
+    .note { color:var(--sub); font-size:14px; }
+
+    .icon { width:80px; height:80px; border-radius:18px; display:block; }
+    h1 { font-size:24px; margin:16px 0 4px; }
+    .lead { color:var(--sub); margin:0 0 24px; }
+    .stack { display:grid; gap:12px; }
+  </style>
+</head>
+<body>
+<main>
+  <img class="icon" src="/pixder/img/pixder-app-icon.png" alt="" width="80" height="80">
+  <h1>Pixder</h1>
+  <p class="lead">스와이프 사진 정리</p>
+  <div class="stack">
+    <a class="btn primary" id="ios" href="https://apps.apple.com/kr/app/id6821498179?pt=129567498&amp;ct=sns-instagram&amp;mt=8">App Store에서 받기</a>
+    <a class="btn secondary" id="android" href="https://play.google.com/store/apps/details?id=com.cumulus.pixder&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dsns-instagram">Google Play에서 받기</a>
+    <a class="btn secondary" href="/pixder/">앱 소개 보기</a>
+  </div>
+  
+  <p class="note">스토어로 넘어가지 않으면 위 버튼을 눌러 주세요.</p>
+</main>
+<script>
+(function(){var g=window.__go||{};var a=document.getElementById('ios'),b=document.getElementById('android');
+if(a&&g.ios)a.href=g.ios;if(b&&g.play)b.href=g.play;})();
+</script>
+</body>
+</html>

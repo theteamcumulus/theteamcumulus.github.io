@@ -18,6 +18,8 @@ Team Cumulus 공식 사이트. 팀 project_id: SITE.
 - 배포 후 검색엔진에 갱신 알림: `python3 tools/indexnow.py`(IndexNow, Bing 등).
 - 지원·개인정보(.md) 페이지는 _layouts/default.html을 쓴다. 새 .md 페이지에는 front matter로 app, app_name, description(고유, 160자 이하), image(앱 아이콘), 영어판이면 lang: en·locale: en_US, ko/en 쌍이 있으면 alternates(ko·en)를 넣는다.
 
+- SNS 설치 바로가기 /go/<slug>/·/ig/(인스타 프로필 링크)는 `python3 tools/golinks/build.py`로 만든다(직접 고치지 않음, docs/campaigns.md 참고).
+
 ## 변경 시 같이 고칠 것
 - 페이지를 추가·변경하면 sitemap.xml lastmod, llms.txt의 해당 앱 항목, 페이지 JSON-LD를 함께 맞춘다.
 - 사이트에 나가지 않아야 할 파일(스크립트, 템플릿, 문서)은 _config.yml의 exclude에 추가한다.

@@ -22,6 +22,15 @@
 | `web-llms` | /llms.txt 앱 항목 (AI 검색·에이전트 경유) | 전 앱 |
 | `web-hub` | 허브(/) 앱 카드의 "App Store에서 보기" | 출시된 앱 |
 
+SNS 설치 바로가기(2026-12-19, `tools/golinks/build.py`가 만든다. apps.json을 바꾸면 다시 실행):
+
+| 주소 | 하는 일 | ct |
+|---|---|---|
+| `/go/<slug>/` | 아이폰 → App Store, 안드로이드 → Google Play로 바로 이동. 그 기기용 앱이 없거나 PC면 버튼 표시. `?c=<ct>`로 캠페인 변경(`sns-threads`면 Play utm_source=threads) | 기본 `sns-instagram` |
+| `/ig/` | 인스타그램 프로필 링크용 앱 모음. 설치 버튼이 기기에 맞는 스토어로 간다 | `sns-instagram-bio` |
+
+Play referrer는 `utm_source=instagram&utm_medium=social&utm_campaign=<ct>`. 두 페이지 모두 noindex이고 sitemap에 넣지 않는다.
+
 예약(사이트 밖에서 쓸 때): `sns-instagram`, `sns-threads`, `sns-x`, `community-<이름>`, `qr-offline`.
 
 앱 안에서 쓰는 것:
