@@ -24,7 +24,7 @@
       ],
       "play": {
         "packageId": "com.cumulus.redday",
-        "status": "testing"
+        "status": "live"
       },
       "name": {
         "ko": "빨간날",
@@ -36,7 +36,7 @@
       "subtitleSource": "appstore",
       "applicationCategory": "LifestyleApplication",
       "summary": {
-        "ko": "빨간날은 주말·공휴일·대체공휴일·연차에는 자동으로 쉬고 평일에만 울리는 무료 아이폰 알람 앱입니다(iOS 26 이상, 한국 공휴일 기준)."
+        "ko": "빨간날은 주말·공휴일·대체공휴일·연차에는 자동으로 쉬고 평일에만 울리는 무료 알람 앱입니다(아이폰 iOS 26 이상·안드로이드 10 이상, 한국 공휴일 기준)."
       },
       "fit": {
         "ko": {
@@ -47,7 +47,7 @@
             "노동절처럼 공휴일에도 출근하는 날이 있는 분"
           ],
           "not": [
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 아직 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 26 미만 아이폰(iOS 26 이상 필요)",
             "한국이 아닌 나라의 공휴일 기준이 필요한 경우(한국 공휴일 기준)"
           ]
@@ -87,7 +87,7 @@
       },
       "llms": {
         "title": "빨간날 (Red Day Alarm)",
-        "intro": "빨간날은 주말·공휴일·대체공휴일·내 휴무일(연차 등)에는 자동으로 울리지 않고 평일에만 울리는 아이폰 알람 앱이다. 한국 공휴일 기준, iOS 26 이상, 무료, 광고 없음, 회원가입 없음.",
+        "intro": "빨간날은 주말·공휴일·대체공휴일·내 휴무일(연차 등)에는 자동으로 울리지 않고 평일에만 울리는 알람 앱이다(아이폰·안드로이드). 한국 공휴일 기준, iOS 26 이상·안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음.",
         "factsHeading": "핵심 사실 (1.0.7 기준, 2026-10-29 확인):",
         "facts": [
           "아이폰 기본 시계 앱의 반복 알람은 요일 단위라 공휴일만 빼는 설정이 없다. 빨간날은 알람마다 '빨간 날에는 쉬기'(기본 켜짐)를 켜 두면 공휴일·대체공휴일·내 휴무일에 울리지 않는다.",
@@ -97,7 +97,7 @@
           "앞으로 2주 미리보기: 날짜별로 울림/쉼과 쉬는 이유 표시, 특정 날짜만 이번 한 번 예외 처리 가능.",
           "iOS AlarmKit 시스템 알람: 무음·집중 모드에서도 울리고 잠금 화면에서 끄기/다시 울림.",
           "알람·레이블·메모·휴무일은 기기에만 저장. 익명 오류 정보와 사용 통계만 수집, 광고 식별자(IDFA) 미사용.",
-          "안드로이드 버전은 아직 출시되지 않았다.",
+          "안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.redday).",
           "'한 번만' 알람은 울리고 나면 자동으로 꺼진다(1.0.7).",
           "알람 사운드는 부드러운 테마·음악 테마 14곡이며 저장 전 '미리 울려보기'로 들을 수 있다(1.0.7).",
           "2028년 이후 공휴일과 새로 지정되는 임시공휴일은 앱 업데이트로 추가한다."
@@ -130,7 +130,8 @@
               "알람 사운드, 다시 울림 간격 설정"
             ],
             "countriesSupported": "KR",
-            "applicationSubCategory": "알람 시계"
+            "applicationSubCategory": "알람 시계",
+            "operatingSystem": "iOS 26.0+, Android 10+"
           },
           "shots": [
             [
@@ -356,6 +357,10 @@
         "kr",
         "us"
       ],
+      "play": {
+        "packageId": "com.cumulus.lifestamp",
+        "status": "live"
+      },
       "name": {
         "ko": "Lifestamp",
         "en": "Lifestamp"
@@ -367,8 +372,8 @@
       "subtitleSource": "appstore",
       "applicationCategory": "PhotographyApplication",
       "summary": {
-        "ko": "Lifestamp는 셔터를 누른 순간의 날짜·시각을 필름 카메라처럼 사진에 새기고, 찍은 뒤에도 스탬프를 바꿀 수 있는 무료 아이폰 카메라 앱입니다.",
-        "en": "Lifestamp is a free iPhone camera app that stamps the date and time of the moment you press the shutter onto your photo, like a film camera, and lets you change the stamp after shooting."
+        "ko": "Lifestamp는 셔터를 누른 순간의 날짜·시각을 필름 카메라처럼 사진에 새기고, 찍은 뒤에도 스탬프를 바꿀 수 있는 무료 카메라 앱(아이폰·안드로이드)입니다.",
+        "en": "Lifestamp is a free camera app for iPhone and Android that stamps the date and time of the moment you press the shutter onto your photo, like a film camera, and lets you change the stamp after shooting."
       },
       "fit": {
         "ko": {
@@ -380,7 +385,7 @@
           ],
           "not": [
             "사진 앱에 있는 기존 사진에 날짜를 넣으려는 경우(앱에서 직접 찍은 사진에만 새깁니다)",
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 17 미만 아이폰(iOS 17 이상 필요)"
           ]
         },
@@ -393,7 +398,7 @@
           ],
           "not": [
             "You want to add dates to photos already in your Photos library (Lifestamp only stamps photos taken in the app)",
-            "You use an Android phone (there is no Android version)",
+            "Your Android phone runs a version earlier than Android 10",
             "Your iPhone runs a version earlier than iOS 17"
           ]
         }
@@ -452,7 +457,7 @@
       },
       "llms": {
         "title": "Lifestamp: 날짜 스탬프 카메라",
-        "intro": "Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날짜 표시처럼 사진에 스탬프로 새겨 주는 아이폰 카메라 앱이다. 슬로건: \"Your life. Your story.\" / \"삶의 모든 순간이 하나의 이야기가 됩니다.\" iOS 17 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 프랑스어, 독일어. 이름 이력: SandTime → Lifory(2026-10-11) → Lifestamp(현재 이름, /lifory/·/sandtime/은 /lifestamp/로 연결).",
+        "intro": "Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날짜 표시처럼 사진에 스탬프로 새겨 주는 카메라 앱이다(아이폰·안드로이드). 슬로건: \"Your life. Your story.\" / \"삶의 모든 순간이 하나의 이야기가 됩니다.\" iOS 17 이상·안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 프랑스어, 독일어. 이름 이력: SandTime → Lifory(2026-10-11) → Lifestamp(현재 이름, /lifory/·/sandtime/은 /lifestamp/로 연결).",
         "factsHeading": "핵심 사실 (1.0.5 기준, 2026-11-06 확인):",
         "facts": [
           "아이폰 기본 카메라에는 사진에 날짜를 새기는 기능이 없다. Lifestamp는 촬영 순간의 기기 날짜·시각·시간대를 미리보기 그대로 사진에 합성한다.",
@@ -463,7 +468,7 @@
           "앱에서 직접 찍은 사진에만 스탬프를 넣는다. 사진 앱 권한은 추가 전용이라 기존 사진을 읽지 않는다.",
           "0.5배 광각·망원 줌, 전면 카메라, 플래시, 가로 촬영 시 스탬프 회전 지원. 원본 해상도로 사진 앱 자동 저장과 공유 시트 전송.",
           "사진과 촬영 시각은 기기(와 이용자의 iPhone 백업)에만 있고 서버로 보내지 않는다. 익명 오류 정보(Firebase Crashlytics)와 사용 통계(Google Analytics for Firebase)만 수집하며 광고 식별자(IDFA)는 쓰지 않는다.",
-          "안드로이드 버전은 없다."
+          "안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.lifestamp)."
         ]
       },
       "pages": [
@@ -495,7 +500,8 @@
               "0.5배 광각부터 망원까지 줌, 전면·후면 카메라, 플래시",
               "원본 해상도로 사진 앱 자동 저장, 공유 시트로 전송"
             ],
-            "applicationSubCategory": "날짜 스탬프 카메라"
+            "applicationSubCategory": "날짜 스탬프 카메라",
+            "operatingSystem": "iOS 17.0+, Android 10+"
           },
           "shots": [
             [
@@ -559,7 +565,8 @@
               "Zoom from 0.5x Ultra Wide to telephoto, front and back cameras, flash",
               "Full-resolution auto-save to Photos and sharing from the share sheet"
             ],
-            "applicationSubCategory": "Date stamp camera"
+            "applicationSubCategory": "Date stamp camera",
+            "operatingSystem": "iOS 17.0+, Android 10+"
           },
           "shots": [
             [
@@ -686,7 +693,7 @@
       ],
       "play": {
         "packageId": "com.cumulus.kindly",
-        "status": "testing"
+        "status": "live"
       },
       "name": {
         "ko": "Kindly",
@@ -699,8 +706,8 @@
       "subtitleSource": "appstore",
       "applicationCategory": "LifestyleApplication",
       "summary": {
-        "ko": "카인들리는 하루 한 문장 명언·성경 구절 위젯과 익명 감사일기·긍정확언 나눔을 담은 무료 아이폰 앱입니다.",
-        "en": "Kindly is a free iPhone app with a daily quote and Bible verse widget and an anonymous community for sharing gratitude and affirmations."
+        "ko": "카인들리는 하루 한 문장 명언·성경 구절 위젯과 익명 감사일기·긍정확언 나눔을 담은 무료 앱(아이폰·안드로이드)입니다.",
+        "en": "Kindly is a free app for iPhone and Android with a daily quote and Bible verse widget and an anonymous community for sharing gratitude and affirmations."
       },
       "fit": {
         "ko": {
@@ -711,7 +718,7 @@
           ],
           "not": [
             "한국어가 아닌 언어로 쓰려는 경우(앱 언어는 한국어)",
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 17 미만 아이폰(iOS 17 이상 필요)"
           ]
         },
@@ -723,7 +730,7 @@
           ],
           "not": [
             "You want the app in a language other than Korean (the app and its quotes are in Korean)",
-            "You use an Android phone (there is no Android version)",
+            "Your Android phone runs a version earlier than Android 10",
             "Your iPhone runs a version earlier than iOS 17"
           ]
         }
@@ -784,7 +791,7 @@
       },
       "llms": {
         "title": "카인들리 (Kindly)",
-        "intro": "카인들리는 하루 한 문장의 명언·성경 구절을 앱과 홈 화면 위젯으로 보여 주고, 감사일기와 긍정확언을 익명으로 나누는 커뮤니티를 담은 아이폰 앱이다. 2026-10-23 대한민국 App Store 출시. 슬로건: \"다정한 말과 사람이 모이는 곳\" / \"Where kind words and kind people gather\". App Store 이름: Kindly - 카인들리 다정한 말, 좋은 사람 (영어 Kindly - Kind Words & People, 한국어 이름 2026-10-21 변경). 홈 화면 앱 이름은 Kindly. iOS 17 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어. 2026-10-15 온루미(Onlumi)에서 이름을 바꿨다(이전 주소 /onlumi/는 /kindly/로 연결). 개발 중 이름은 좋은말.",
+        "intro": "카인들리는 하루 한 문장의 명언·성경 구절을 앱과 홈 화면 위젯으로 보여 주고, 감사일기와 긍정확언을 익명으로 나누는 커뮤니티를 담은 앱이다(아이폰·안드로이드). 2026-10-23 대한민국 App Store 출시. 슬로건: \"다정한 말과 사람이 모이는 곳\" / \"Where kind words and kind people gather\". App Store 이름: Kindly - 카인들리 다정한 말, 좋은 사람 (영어 Kindly - Kind Words & People, 한국어 이름 2026-10-21 변경). 홈 화면 앱 이름은 Kindly. iOS 17 이상·안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어. 2026-10-15 온루미(Onlumi)에서 이름을 바꿨다(이전 주소 /onlumi/는 /kindly/로 연결). 개발 중 이름은 좋은말.",
         "factsHeading": "핵심 사실 (2026-10-24 확인, 1.0.1):",
         "facts": [
           "문장 1,866개, 21가지 주제(긍정, 감사, 위로, 사랑, 용기, 불안 이겨내기, 우울할 때, 이별, 짝사랑, 자신감, 성경말씀 등). 명언은 인물·출처를 함께 적고 원전을 확인했으며(2026-10-22 전수 검증), 성경 구절은 개역개정.",
@@ -795,7 +802,7 @@
           "오늘의 문장 탭: 문장·즐겨찾기(하트한 문장, 위젯도 따라감)·모두의 마음(다른 사용자 글을 카드로 넘겨 보기). 마음 나눔 글 북마크는 마음 서랍 › 북마크에 기기 저장.",
           "의견: 설정 › 의견 보내기(앱 버전·기기 정보가 담긴 메일), App Store 리뷰 링크. 문의 contact@cumulus.team.",
           "즐겨찾기·북마크·테마는 기기에만 저장. 커뮤니티 글은 Supabase(서울 리전). 익명 오류 정보(Firebase Crashlytics)와 사용 통계(Google Analytics for Firebase)만 수집하며 광고 식별자(IDFA)는 쓰지 않는다.",
-          "안드로이드 버전은 없다."
+          "안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.kindly)."
         ]
       },
       "pages": [
@@ -826,7 +833,8 @@
               "안전한 공간",
               "마음 서랍과 배경"
             ],
-            "applicationSubCategory": "감사일기·긍정확언"
+            "applicationSubCategory": "감사일기·긍정확언",
+            "operatingSystem": "iOS 17.0+, Android 10+"
           },
           "shots": [
             [
@@ -884,7 +892,8 @@
               "A safe space",
               "Favorites & backgrounds"
             ],
-            "applicationSubCategory": "Gratitude journal and affirmations"
+            "applicationSubCategory": "Gratitude journal and affirmations",
+            "operatingSystem": "iOS 17.0+, Android 10+"
           },
           "shots": [
             [
@@ -1475,6 +1484,10 @@
       "storeCountries": [
         "kr"
       ],
+      "play": {
+        "packageId": "com.cumulus.walk",
+        "status": "live"
+      },
       "name": {
         "ko": "거닐다",
         "en": "거닐다"
@@ -1486,8 +1499,8 @@
       "subtitleSource": "appstore",
       "applicationCategory": "HealthApplication",
       "summary": {
-        "ko": "거닐다는 음성 안내를 들으며 10–30분 걷기 명상을 하는 무료 아이폰 + Apple Watch 앱입니다. 발, 숨, 몸, 소리와 시야, 둘러보기 순서로 짧은 문장이 걷기에 머물게 돕고, 심박이 너무 오르지 않게 살핍니다.",
-        "en": "거닐다 (Geonilda) is a free iPhone + Apple Watch walking meditation app: short voice prompts guide a 10–30 minute mindful walk through feet, breath, body, senses and surroundings, and keep your heart rate from climbing too high. Korean only; health data stays on your device."
+        "ko": "거닐다는 음성 안내를 들으며 10–30분 걷기 명상을 하는 무료 앱입니다(아이폰 + Apple Watch, 안드로이드). 발, 숨, 몸, 소리와 시야, 둘러보기 순서로 짧은 문장이 걷기에 머물게 돕고, 심박이 너무 오르지 않게 살핍니다.",
+        "en": "거닐다 (Geonilda) is a free walking meditation app for iPhone + Apple Watch and Android: short voice prompts guide a 10–30 minute mindful walk through feet, breath, body, senses and surroundings, and keep your heart rate from climbing too high. Korean only; health data stays on your device."
       },
       "fit": {
         "ko": {
@@ -1500,7 +1513,7 @@
           "not": [
             "달리기 코칭이 필요한 경우(같은 팀의 펄시를 보세요)",
             "자연음 배경이나 긴 강의형 명상을 원하는 경우(짧은 문장 안내만 있고, 음악은 Spotify 같은 음악 앱과 함께 씁니다)",
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 17 미만 아이폰"
           ]
         }
@@ -1543,7 +1556,7 @@
       },
       "llms": {
         "title": "거닐다",
-        "intro": "거닐다는 걷기 명상 전용 아이폰 + Apple Watch 앱이다. 길이(10·15·20·30분·정하지 않음)를 고르고 시작하면 안착 → 본 걷기(발·숨과 걸음·몸·소리와 시야·둘러보기·지금 여기) → 마무리 세 막으로 짧은 마음챙김 문장을 음성·햅틱·화면 한 줄로 안내한다. 2026-10-31 App Store에 출시됐다(App Store 이름: 거닐다 - 걷기명상, 산책). iOS 17 이상, watchOS 10 이상, 무료, 광고 없음, 회원가입 없음, 건강 데이터는 기기 안에만. 앱 언어: 한국어. 같은 팀 러닝 코치 앱 펄시의 명상 걷기를 떼어 내 만든 앱이다.",
+        "intro": "거닐다는 걷기 명상 전용 앱이다(아이폰 + Apple Watch, 안드로이드). 길이(10·15·20·30분·정하지 않음)를 고르고 시작하면 안착 → 본 걷기(발·숨과 걸음·몸·소리와 시야·둘러보기·지금 여기) → 마무리 세 막으로 짧은 마음챙김 문장을 음성·햅틱·화면 한 줄로 안내한다. 2026-10-31 App Store에 출시됐다(App Store 이름: 거닐다 - 걷기명상, 산책). iOS 17 이상, watchOS 10 이상, 안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음, 건강 데이터는 기기 안에만. 앱 언어: 한국어. 같은 팀 러닝 코치 앱 펄시의 명상 걷기를 떼어 내 만든 앱이다.",
         "factsHeading": "핵심 사실 (1.2 기준, 2026-11-04 확인):",
         "facts": [
           "안내 문장 221개를 세션마다 다르게 고르고, 안내 간격은 자주(35–60초)·보통(50–90초)·적게(90–150초) 중 고른다. 자동이면 처음 세 번은 자주, 그다음은 보통. 문장은 지시가 아니라 초대형('~해 봐요')이고 30자 이하.",
@@ -1556,7 +1569,7 @@
           "건강 앱 읽기: 심박수·운동·안정 시 심박수·생년월일. 쓰기: 걷기 운동 기록·운동 경로·마음 챙기기(5분 이상 명상 걷기만, 설정에서 끌 수 있음).",
           "걷기 기록·설정은 iPhone에만 저장하고 iCloud 백업에 넣지 않는다. Watch에는 심박 안내에 필요한 값과 명상 걷기 설정만 기기끼리 보낸다. 서버·광고 SDK가 없고, 건강 데이터·정확한 위치·기분을 빼고 고른 길이·걸은 시간 범위·횟수 같은 사용 통계만 Firebase Analytics로 이용자와 연결하지 않고 모은다(1.1부터).",
           "의료 기기가 아니며 진단·치료에 쓸 수 없다. 처음 실행할 때 안전 안내와 심박수에 영향을 주는 약 복용 여부를 묻는다.",
-          "안드로이드 버전은 없다."
+          "안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.walk)."
         ]
       },
       "pages": [
@@ -1591,7 +1604,7 @@
               "iPhone",
               "Apple Watch"
             ],
-            "operatingSystem": "iOS 17.0+, watchOS 10+"
+            "operatingSystem": "iOS 17.0+, watchOS 10+, Android 10+"
           },
           "shots": [
             [

@@ -31,7 +31,7 @@ LANG_NAMES = {
 L = {
     'ko': {
         'icon_alt': '{name} 앱 아이콘', 'badge': '/assets/appstore-badge-ko.svg', 'badge_w': 130,
-        'badge_alt': 'App Store에서 다운로드', 'soon': 'App Store 출시 예정', 'strip': '앱 요약',
+        'badge_alt': 'App Store에서 다운로드', 'play_get': 'Google Play에서 받기', 'soon': 'App Store 출시 예정', 'strip': '앱 요약',
         'ratings': '평가 {n}개', 'stars_vh': '5점 만점에 {r}점', 'age': '연령', 'age_cap': '세', 'category': '카테고리',
         'developer': '개발자', 'language': '언어', 'lang_more': '외 {n}개 언어', 'size': '크기',
         'shots_h': '미리 보기', 'shots_label': '스크린샷 {n}장, 좌우로 넘겨 보기',
@@ -45,7 +45,7 @@ L = {
     },
     'en': {
         'icon_alt': '{name} app icon', 'badge': '/assets/appstore-badge-en.svg', 'badge_w': 120,
-        'badge_alt': 'Download on the App Store', 'soon': 'Coming soon to the App Store', 'strip': 'App summary',
+        'badge_alt': 'Download on the App Store', 'play_get': 'Get it on Google Play', 'soon': 'Coming soon to the App Store', 'strip': 'App summary',
         'ratings': '{n} Ratings', 'stars_vh': '{r} out of 5', 'age': 'Age', 'age_cap': 'Years Old', 'category': 'Category',
         'developer': 'Developer', 'language': 'Language', 'lang_more': '+ {n} More', 'size': 'Size',
         'shots_h': 'Screenshots', 'shots_label': '{n} screenshots, scroll sideways',
@@ -71,6 +71,9 @@ header.hero :focus-visible{outline-color:#fff;box-shadow:0 0 0 6px rgba(0,0,0,.6
 .as-name{font-size:1.375rem;line-height:1.25;font-weight:700;margin:0}
 .as-sub,.as-dev{margin:2px 0 0;font-size:1rem}.as-dev{font-size:.875rem}.as-dev a{color:inherit}
 .as-get{display:inline-block;margin-top:12px;padding:2px 0}.as-get img{display:block;height:40px;width:auto}
+.as-get:has(+.as-play){margin-right:8px}
+.as-play{display:inline-flex;align-items:center;height:40px;margin:12px 0 0;padding:0 14px;border:1px solid currentColor;border-radius:8px;font-size:.9375rem;font-weight:600;color:inherit;text-decoration:none;vertical-align:top}
+.as-alt{margin:10px 0 0}.as-alt a{color:inherit}
 .as-soon{display:inline-block;margin:12px 0 0;padding:6px 12px;border:1px solid currentColor;border-radius:8px;font-size:.9375rem;font-weight:600}
 .as-tagline{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;line-height:1.3;margin:0 0 10px}
 .as-strip{overflow-x:auto;scroll-snap-type:x mandatory;border-bottom:1px solid var(--as-line)}
@@ -204,6 +207,10 @@ def play_link(app, ct):
     return f'{url}&amp;referrer={referrer}'
 
 
+def play_live(app):
+    return (app.get('play') or {}).get('status') == 'live'
+
+
 def play_testing(app):
     return (app.get('play') or {}).get('status') == 'testing'
 
@@ -247,6 +254,10 @@ def block_hero(app, page, data):
     if is_live(app):
         get = (f'      <a class="as-get" href="{store_link(page, "hero", data["site"]["pt"])}">'
                f'<img src="{t["badge"]}" width="{t["badge_w"]}" height="40" alt="{esc(t["badge_alt"])}"></a>')
+        # 2026-12-18: Google Play 정식 출시 앱은 히어로에 Play 링크도 둔다.
+        # 출퇴근날씨는 템플릿(build_landing.py)이 Play 버튼을 직접 갖고 있어 빼고 넣는다(cta 없는 페이지).
+        if play_live(app) and page.get('cta'):
+            get += f' <a class="as-play" href="{play_link(app, page["ct"] + "-hero")}" rel="noopener">{esc(t["play_get"])}</a>'
     else:
         get = f'      <p class="as-soon">{esc(t["soon"])}</p>'
     return '\n'.join([
@@ -444,7 +455,9 @@ def block_cta(app, page, data):
     cta = page['cta']
     if is_live(app):
         return (f'        <p>{cta["textLive"]}</p>\n'
-                f'        <a class="{cta["class"]}" href="{store_link(page, "bottom", data["site"]["pt"])}">{cta["label"]}</a>')
+                f'        <a class="{cta["class"]}" href="{store_link(page, "bottom", data["site"]["pt"])}">{cta["label"]}</a>'
+                + (f'\n        <p class="as-alt"><a href="{play_link(app, page["ct"] + "-bottom")}" rel="noopener">{esc(L[page["lang"]]["play_get"])}</a></p>'
+                   if play_live(app) else ''))
     return f'        <p>{cta["textSoon"]}</p>\n        <p class="as-soon">{esc(L[page["lang"]]["soon"])}</p>'
 
 

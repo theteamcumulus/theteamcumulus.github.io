@@ -19,7 +19,7 @@
       "subtitleSource": "appstore",
       "developer": "Team Cumulus",
       "summary": {
-        "ko": "빨간날은 주말·공휴일·대체공휴일·연차에는 자동으로 쉬고 평일에만 울리는 무료 아이폰 알람 앱입니다(iOS 26 이상, 한국 공휴일 기준)."
+        "ko": "빨간날은 주말·공휴일·대체공휴일·연차에는 자동으로 쉬고 평일에만 울리는 무료 알람 앱입니다(아이폰 iOS 26 이상·안드로이드 10 이상, 한국 공휴일 기준)."
       },
       "iconUrl": "https://cumulus.team/redday/img/redday-app-icon.png",
       "landingUrls": {
@@ -58,8 +58,7 @@
       "storefront": "kr",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.redday",
       "playPackageId": "com.cumulus.redday",
-      "playStatus": "testing",
-      "playTestingUrl": "https://play.google.com/apps/testing/com.cumulus.redday",
+      "playStatus": "live",
       "fit": {
         "ko": {
           "for": [
@@ -69,7 +68,7 @@
             "노동절처럼 공휴일에도 출근하는 날이 있는 분"
           ],
           "not": [
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 아직 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 26 미만 아이폰(iOS 26 이상 필요)",
             "한국이 아닌 나라의 공휴일 기준이 필요한 경우(한국 공휴일 기준)"
           ]
@@ -164,8 +163,8 @@
       "subtitleSource": "appstore",
       "developer": "Team Cumulus",
       "summary": {
-        "ko": "Lifestamp는 셔터를 누른 순간의 날짜·시각을 필름 카메라처럼 사진에 새기고, 찍은 뒤에도 스탬프를 바꿀 수 있는 무료 아이폰 카메라 앱입니다.",
-        "en": "Lifestamp is a free iPhone camera app that stamps the date and time of the moment you press the shutter onto your photo, like a film camera, and lets you change the stamp after shooting."
+        "ko": "Lifestamp는 셔터를 누른 순간의 날짜·시각을 필름 카메라처럼 사진에 새기고, 찍은 뒤에도 스탬프를 바꿀 수 있는 무료 카메라 앱(아이폰·안드로이드)입니다.",
+        "en": "Lifestamp is a free camera app for iPhone and Android that stamps the date and time of the moment you press the shutter onto your photo, like a film camera, and lets you change the stamp after shooting."
       },
       "iconUrl": "https://cumulus.team/lifestamp/img/lifestamp-app-icon.png",
       "landingUrls": {
@@ -211,6 +210,9 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/74/8f/8a748f6f-6238-0062-0e60-2a4f3681fd1f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "checked": "2026-12-05",
       "storefront": "kr",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.lifestamp",
+      "playPackageId": "com.cumulus.lifestamp",
+      "playStatus": "live",
       "fit": {
         "ko": {
           "for": [
@@ -221,7 +223,7 @@
           ],
           "not": [
             "사진 앱에 있는 기존 사진에 날짜를 넣으려는 경우(앱에서 직접 찍은 사진에만 새깁니다)",
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 17 미만 아이폰(iOS 17 이상 필요)"
           ]
         },
@@ -234,7 +236,7 @@
           ],
           "not": [
             "You want to add dates to photos already in your Photos library (Lifestamp only stamps photos taken in the app)",
-            "You use an Android phone (there is no Android version)",
+            "Your Android phone runs a version earlier than Android 10",
             "Your iPhone runs a version earlier than iOS 17"
           ]
         }
@@ -256,8 +258,8 @@
       "subtitleSource": "appstore",
       "developer": "Team Cumulus",
       "summary": {
-        "ko": "카인들리는 하루 한 문장 명언·성경 구절 위젯과 익명 감사일기·긍정확언 나눔을 담은 무료 아이폰 앱입니다.",
-        "en": "Kindly is a free iPhone app with a daily quote and Bible verse widget and an anonymous community for sharing gratitude and affirmations."
+        "ko": "카인들리는 하루 한 문장 명언·성경 구절 위젯과 익명 감사일기·긍정확언 나눔을 담은 무료 앱(아이폰·안드로이드)입니다.",
+        "en": "Kindly is a free app for iPhone and Android with a daily quote and Bible verse widget and an anonymous community for sharing gratitude and affirmations."
       },
       "iconUrl": "https://cumulus.team/kindly/img/kindly-app-icon.png",
       "landingUrls": {
@@ -299,8 +301,7 @@
       "storefront": "kr",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.kindly",
       "playPackageId": "com.cumulus.kindly",
-      "playStatus": "testing",
-      "playTestingUrl": "https://play.google.com/apps/testing/com.cumulus.kindly",
+      "playStatus": "live",
       "fit": {
         "ko": {
           "for": [
@@ -310,7 +311,7 @@
           ],
           "not": [
             "한국어가 아닌 언어로 쓰려는 경우(앱 언어는 한국어)",
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 17 미만 아이폰(iOS 17 이상 필요)"
           ]
         },
@@ -322,7 +323,7 @@
           ],
           "not": [
             "You want the app in a language other than Korean (the app and its quotes are in Korean)",
-            "You use an Android phone (there is no Android version)",
+            "Your Android phone runs a version earlier than Android 10",
             "Your iPhone runs a version earlier than iOS 17"
           ]
         }
@@ -507,8 +508,8 @@
       "subtitleSource": "appstore",
       "developer": "Team Cumulus",
       "summary": {
-        "ko": "거닐다는 음성 안내를 들으며 10–30분 걷기 명상을 하는 무료 아이폰 + Apple Watch 앱입니다. 발, 숨, 몸, 소리와 시야, 둘러보기 순서로 짧은 문장이 걷기에 머물게 돕고, 심박이 너무 오르지 않게 살핍니다.",
-        "en": "거닐다 (Geonilda) is a free iPhone + Apple Watch walking meditation app: short voice prompts guide a 10–30 minute mindful walk through feet, breath, body, senses and surroundings, and keep your heart rate from climbing too high. Korean only; health data stays on your device."
+        "ko": "거닐다는 음성 안내를 들으며 10–30분 걷기 명상을 하는 무료 앱입니다(아이폰 + Apple Watch, 안드로이드). 발, 숨, 몸, 소리와 시야, 둘러보기 순서로 짧은 문장이 걷기에 머물게 돕고, 심박이 너무 오르지 않게 살핍니다.",
+        "en": "거닐다 (Geonilda) is a free walking meditation app for iPhone + Apple Watch and Android: short voice prompts guide a 10–30 minute mindful walk through feet, breath, body, senses and surroundings, and keep your heart rate from climbing too high. Korean only; health data stays on your device."
       },
       "iconUrl": "https://cumulus.team/walk/img/walk-app-icon.png",
       "landingUrls": {
@@ -545,6 +546,9 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/a4/20/fca420ac-c1a9-c476-70fa-7d47a99a2b66/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "checked": "2026-12-05",
       "storefront": "kr",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cumulus.walk",
+      "playPackageId": "com.cumulus.walk",
+      "playStatus": "live",
       "fit": {
         "ko": {
           "for": [
@@ -556,7 +560,7 @@
           "not": [
             "달리기 코칭이 필요한 경우(같은 팀의 펄시를 보세요)",
             "자연음 배경이나 긴 강의형 명상을 원하는 경우(짧은 문장 안내만 있고, 음악은 Spotify 같은 음악 앱과 함께 씁니다)",
-            "안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)",
+            "안드로이드 10 미만 폰(안드로이드 10 이상 필요)",
             "iOS 17 미만 아이폰"
           ]
         }

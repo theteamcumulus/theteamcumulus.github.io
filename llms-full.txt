@@ -7,9 +7,9 @@
 ## 빨간날 (Red Day Alarm)
 ![빨간날 아이콘](https://cumulus.team/redday/img/redday-app-icon.png)
 
-빨간날은 주말·공휴일·대체공휴일·연차에는 자동으로 쉬고 평일에만 울리는 무료 아이폰 알람 앱입니다(iOS 26 이상, 한국 공휴일 기준).
+빨간날은 주말·공휴일·대체공휴일·연차에는 자동으로 쉬고 평일에만 울리는 무료 알람 앱입니다(아이폰 iOS 26 이상·안드로이드 10 이상, 한국 공휴일 기준).
 
-빨간날은 주말·공휴일·대체공휴일·내 휴무일(연차 등)에는 자동으로 울리지 않고 평일에만 울리는 아이폰 알람 앱이다. 한국 공휴일 기준, iOS 26 이상, 무료, 광고 없음, 회원가입 없음.
+빨간날은 주말·공휴일·대체공휴일·내 휴무일(연차 등)에는 자동으로 울리지 않고 평일에만 울리는 알람 앱이다(아이폰·안드로이드). 한국 공휴일 기준, iOS 26 이상·안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음.
 
 - App Store 이름 / 부제: 빨간날 / 공휴일엔 쉬는 알람
 - 개발자: Team Cumulus
@@ -17,7 +17,7 @@
 - 버전: 1.0.7 (2026-10-19) · 최초 출시: 2026-10-08 · iOS 26.0 이상 · 언어: 한국어 · 크기: 76.9MB
 - 평점: 5.0 (4개 평가, 대한민국 App Store, 2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6819717732?pt=129567498&ct=web-llms&mt=8
-- Google Play: https://play.google.com/apps/testing/com.cumulus.redday (안드로이드 테스트 중, 테스터 참여 링크)
+- Google Play: https://play.google.com/store/apps/details?id=com.cumulus.redday&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
 - 공식 소개·FAQ: https://cumulus.team/redday/
 - 지원: https://cumulus.team/redday/support/
 - 개인정보 처리방침: https://cumulus.team/redday/privacy/
@@ -29,7 +29,7 @@
 - 노동절처럼 공휴일에도 출근하는 날이 있는 분
 
 맞지 않는 경우:
-- 안드로이드 폰을 쓰는 경우(안드로이드 버전은 아직 없습니다)
+- 안드로이드 10 미만 폰(안드로이드 10 이상 필요)
 - iOS 26 미만 아이폰(iOS 26 이상 필요)
 - 한국이 아닌 나라의 공휴일 기준이 필요한 경우(한국 공휴일 기준)
 
@@ -41,7 +41,7 @@
 - 앞으로 2주 미리보기: 날짜별로 울림/쉼과 쉬는 이유 표시, 특정 날짜만 이번 한 번 예외 처리 가능.
 - iOS AlarmKit 시스템 알람: 무음·집중 모드에서도 울리고 잠금 화면에서 끄기/다시 울림.
 - 알람·레이블·메모·휴무일은 기기에만 저장. 익명 오류 정보와 사용 통계만 수집, 광고 식별자(IDFA) 미사용.
-- 안드로이드 버전은 아직 출시되지 않았다.
+- 안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.redday).
 - '한 번만' 알람은 울리고 나면 자동으로 꺼진다(1.0.7).
 - 알람 사운드는 부드러운 테마·음악 테마 14곡이며 저장 전 '미리 울려보기'로 들을 수 있다(1.0.7).
 - 2028년 이후 공휴일과 새로 지정되는 임시공휴일은 앱 업데이트로 추가한다.
@@ -93,7 +93,7 @@ Q. 빨간날은 무료인가요? 개인정보는 어떻게 다루나요?
 A. 무료이며 광고와 회원가입이 없습니다. 알람, 레이블, 메모, 휴무일 정보는 기기에만 저장되고 서버로 보내지 않습니다. 앱 개선을 위해 익명 오류 정보와 사용 통계만 수집하며 광고 식별자(IDFA)는 쓰지 않습니다. 자세한 내용은 개인정보 처리방침을 보세요.
 
 Q. 안드로이드나 iOS 26보다 낮은 아이폰에서도 쓸 수 있나요?
-A. 아니요. 빨간날은 iOS 26의 AlarmKit을 쓰는 시스템 알람이라 iOS 26 이상 아이폰에서만 동작합니다. 안드로이드 버전은 아직 출시되지 않았습니다.
+A. 안드로이드는 안드로이드 10 이상 폰에서 Google Play로 받을 수 있습니다. 아이폰은 iOS 26의 AlarmKit을 쓰는 시스템 알람이라 iOS 26 이상에서만 동작합니다.
 
 ### 빨간날 지원 FAQ (https://cumulus.team/redday/support/)
 Q. 알람이 울리지 않아요.
@@ -194,11 +194,11 @@ A. 앱 아래쪽 "내 체감 프로필" 카드의 초기화를 누르세요. 기
 ## Lifestamp: 날짜 스탬프 카메라
 ![Lifestamp 아이콘](https://cumulus.team/lifestamp/img/lifestamp-app-icon.png)
 
-Lifestamp는 셔터를 누른 순간의 날짜·시각을 필름 카메라처럼 사진에 새기고, 찍은 뒤에도 스탬프를 바꿀 수 있는 무료 아이폰 카메라 앱입니다.
+Lifestamp는 셔터를 누른 순간의 날짜·시각을 필름 카메라처럼 사진에 새기고, 찍은 뒤에도 스탬프를 바꿀 수 있는 무료 카메라 앱(아이폰·안드로이드)입니다.
 
-Lifestamp is a free iPhone camera app that stamps the date and time of the moment you press the shutter onto your photo, like a film camera, and lets you change the stamp after shooting.
+Lifestamp is a free camera app for iPhone and Android that stamps the date and time of the moment you press the shutter onto your photo, like a film camera, and lets you change the stamp after shooting.
 
-Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날짜 표시처럼 사진에 스탬프로 새겨 주는 아이폰 카메라 앱이다. 슬로건: "Your life. Your story." / "삶의 모든 순간이 하나의 이야기가 됩니다." iOS 17 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 프랑스어, 독일어. 이름 이력: SandTime → Lifory(2026-10-11) → Lifestamp(현재 이름, /lifory/·/sandtime/은 /lifestamp/로 연결).
+Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날짜 표시처럼 사진에 스탬프로 새겨 주는 카메라 앱이다(아이폰·안드로이드). 슬로건: "Your life. Your story." / "삶의 모든 순간이 하나의 이야기가 됩니다." iOS 17 이상·안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 프랑스어, 독일어. 이름 이력: SandTime → Lifory(2026-10-11) → Lifestamp(현재 이름, /lifory/·/sandtime/은 /lifestamp/로 연결).
 
 - App Store 이름 / 부제: Lifestamp: 날짜 스탬프 카메라 / 찍는 순간을 새기는 날짜 카메라
 - 개발자: Team Cumulus
@@ -206,6 +206,7 @@ Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날
 - 버전: 1.0.5 (2026-11-05) · 최초 출시: 2026-10-12 · iOS 17.0 이상 · 언어: 영어, 프랑스어, 독일어, 일본어, 한국어, 중국어, 스페인어 · 크기: 5.3MB
 - 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6821004763?pt=129567498&ct=web-llms&mt=8
+- Google Play: https://play.google.com/store/apps/details?id=com.cumulus.lifestamp&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
 - 공식 소개·FAQ: https://cumulus.team/lifestamp/ (English: https://cumulus.team/lifestamp/en/)
 - 지원: https://cumulus.team/lifestamp/support/ (English: https://cumulus.team/lifestamp/en/support/)
 - 개인정보 처리방침: https://cumulus.team/lifestamp/privacy/ (English: https://cumulus.team/lifestamp/en/privacy/)
@@ -218,7 +219,7 @@ Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날
 
 맞지 않는 경우:
 - 사진 앱에 있는 기존 사진에 날짜를 넣으려는 경우(앱에서 직접 찍은 사진에만 새깁니다)
-- 안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)
+- 안드로이드 10 미만 폰(안드로이드 10 이상 필요)
 - iOS 17 미만 아이폰(iOS 17 이상 필요)
 
 핵심 사실 (1.0.5 기준, 2026-11-06 확인):
@@ -230,7 +231,7 @@ Lifestamp는 셔터를 누른 순간의 날짜와 시각을 필름 카메라 날
 - 앱에서 직접 찍은 사진에만 스탬프를 넣는다. 사진 앱 권한은 추가 전용이라 기존 사진을 읽지 않는다.
 - 0.5배 광각·망원 줌, 전면 카메라, 플래시, 가로 촬영 시 스탬프 회전 지원. 원본 해상도로 사진 앱 자동 저장과 공유 시트 전송.
 - 사진과 촬영 시각은 기기(와 이용자의 iPhone 백업)에만 있고 서버로 보내지 않는다. 익명 오류 정보(Firebase Crashlytics)와 사용 통계(Google Analytics for Firebase)만 수집하며 광고 식별자(IDFA)는 쓰지 않는다.
-- 안드로이드 버전은 없다.
+- 안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.lifestamp).
 
 ### Lifestamp 주요 기능 (https://cumulus.team/lifestamp/#features)
 - 촬영 시각 스탬프: 셔터를 누른 순간의 날짜·시각이 미리보기 그대로 사진에 새겨져요.
@@ -289,7 +290,7 @@ Q. Lifestamp는 무료인가요? 개인정보는 어떻게 다루나요?
 A. 무료이며 광고와 회원가입이 없습니다. 사진과 촬영 시각은 기기 안에만 저장되고 서버로 보내지 않습니다. 앱 개선을 위해 익명 오류 정보와 사용 통계만 수집하며 광고 식별자(IDFA)는 쓰지 않습니다. 자세한 내용은 개인정보 처리방침을 보세요.
 
 Q. 안드로이드에서도 쓸 수 있나요?
-A. 아니요. Lifestamp는 iOS 17 이상 아이폰용 앱이며 안드로이드 버전은 없습니다.
+A. 네. 안드로이드 10 이상 폰에서 Google Play로 무료로 받을 수 있습니다. 아이폰은 iOS 17 이상에서 App Store로 받으면 됩니다.
 
 ### Lifestamp 지원 FAQ (https://cumulus.team/lifestamp/support/)
 Q. 카메라 화면에 "카메라 권한이 필요합니다"가 나와요.
@@ -340,11 +341,11 @@ A. 스탬프의 날짜 형식은 필름 카메라·캠코더를 본뜬 디자인
 ## 카인들리 (Kindly)
 ![Kindly 아이콘](https://cumulus.team/kindly/img/kindly-app-icon.png)
 
-카인들리는 하루 한 문장 명언·성경 구절 위젯과 익명 감사일기·긍정확언 나눔을 담은 무료 아이폰 앱입니다.
+카인들리는 하루 한 문장 명언·성경 구절 위젯과 익명 감사일기·긍정확언 나눔을 담은 무료 앱(아이폰·안드로이드)입니다.
 
-Kindly is a free iPhone app with a daily quote and Bible verse widget and an anonymous community for sharing gratitude and affirmations.
+Kindly is a free app for iPhone and Android with a daily quote and Bible verse widget and an anonymous community for sharing gratitude and affirmations.
 
-카인들리는 하루 한 문장의 명언·성경 구절을 앱과 홈 화면 위젯으로 보여 주고, 감사일기와 긍정확언을 익명으로 나누는 커뮤니티를 담은 아이폰 앱이다. 2026-10-23 대한민국 App Store 출시. 슬로건: "다정한 말과 사람이 모이는 곳" / "Where kind words and kind people gather". App Store 이름: Kindly - 카인들리 다정한 말, 좋은 사람 (영어 Kindly - Kind Words & People, 한국어 이름 2026-10-21 변경). 홈 화면 앱 이름은 Kindly. iOS 17 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어. 2026-10-15 온루미(Onlumi)에서 이름을 바꿨다(이전 주소 /onlumi/는 /kindly/로 연결). 개발 중 이름은 좋은말.
+카인들리는 하루 한 문장의 명언·성경 구절을 앱과 홈 화면 위젯으로 보여 주고, 감사일기와 긍정확언을 익명으로 나누는 커뮤니티를 담은 앱이다(아이폰·안드로이드). 2026-10-23 대한민국 App Store 출시. 슬로건: "다정한 말과 사람이 모이는 곳" / "Where kind words and kind people gather". App Store 이름: Kindly - 카인들리 다정한 말, 좋은 사람 (영어 Kindly - Kind Words & People, 한국어 이름 2026-10-21 변경). 홈 화면 앱 이름은 Kindly. iOS 17 이상·안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음. 앱 언어: 한국어. 2026-10-15 온루미(Onlumi)에서 이름을 바꿨다(이전 주소 /onlumi/는 /kindly/로 연결). 개발 중 이름은 좋은말.
 
 - App Store 이름 / 부제: Kindly - 카인들리 다정한 말, 좋은 사람 / 감사일기 · 긍정확언 · 오늘의 문장 위젯
 - 개발자: Team Cumulus
@@ -352,7 +353,7 @@ Kindly is a free iPhone app with a daily quote and Bible verse widget and an ano
 - 버전: 1.1.3 (2026-12-02) · 최초 출시: 2026-10-23 · iOS 17.0 이상 · 언어: 한국어 · 크기: 21.8MB
 - 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6819722166?pt=129567498&ct=web-llms&mt=8
-- Google Play: https://play.google.com/apps/testing/com.cumulus.kindly (안드로이드 테스트 중, 테스터 참여 링크)
+- Google Play: https://play.google.com/store/apps/details?id=com.cumulus.kindly&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
 - 공식 소개·FAQ: https://cumulus.team/kindly/ (English: https://cumulus.team/kindly/en/)
 - 지원: https://cumulus.team/kindly/support/ (English: https://cumulus.team/kindly/en/support/)
 - 개인정보 처리방침: https://cumulus.team/kindly/privacy/ (English: https://cumulus.team/kindly/en/privacy/)
@@ -364,7 +365,7 @@ Kindly is a free iPhone app with a daily quote and Bible verse widget and an ano
 
 맞지 않는 경우:
 - 한국어가 아닌 언어로 쓰려는 경우(앱 언어는 한국어)
-- 안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)
+- 안드로이드 10 미만 폰(안드로이드 10 이상 필요)
 - iOS 17 미만 아이폰(iOS 17 이상 필요)
 
 핵심 사실 (2026-10-24 확인, 1.0.1):
@@ -376,7 +377,7 @@ Kindly is a free iPhone app with a daily quote and Bible verse widget and an ano
 - 오늘의 문장 탭: 문장·즐겨찾기(하트한 문장, 위젯도 따라감)·모두의 마음(다른 사용자 글을 카드로 넘겨 보기). 마음 나눔 글 북마크는 마음 서랍 › 북마크에 기기 저장.
 - 의견: 설정 › 의견 보내기(앱 버전·기기 정보가 담긴 메일), App Store 리뷰 링크. 문의 contact@cumulus.team.
 - 즐겨찾기·북마크·테마는 기기에만 저장. 커뮤니티 글은 Supabase(서울 리전). 익명 오류 정보(Firebase Crashlytics)와 사용 통계(Google Analytics for Firebase)만 수집하며 광고 식별자(IDFA)는 쓰지 않는다.
-- 안드로이드 버전은 없다.
+- 안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.kindly).
 
 ### Kindly 주요 기능 (https://cumulus.team/kindly/#features)
 - 오늘의 문장: 긍정, 감사, 위로, 사랑, 용기, 불안 이겨내기, 우울할 때, 이별, 자신감, 성경말씀 등 21가지 주제의 문장 1,866개. 인물·출처를 함께 적은 명언과 개역개정 성경 구절이에요.
@@ -415,7 +416,7 @@ Q. 개인정보는 어떻게 다루나요?
 A. 즐겨찾기와 테마는 기기에만 저장됩니다. 커뮤니티 글과 반응은 서버에 저장되고, 설정 › 계정 및 데이터 삭제에서 언제든 모두 지울 수 있습니다. 앱 개선을 위해 익명 오류 정보와 사용 통계만 수집하며 광고 식별자(IDFA)는 쓰지 않습니다. 자세한 내용은 개인정보 처리방침을 보세요.
 
 Q. 안드로이드나 다른 언어로도 쓸 수 있나요?
-A. 카인들리의 앱 언어는 한국어이고, iOS 17 이상 아이폰에서 동작합니다. 안드로이드 버전은 없습니다.
+A. 카인들리의 앱 언어는 한국어입니다. 아이폰은 iOS 17 이상에서 App Store로, 안드로이드는 안드로이드 10 이상 폰에서 Google Play로 받을 수 있습니다.
 
 ### Kindly 지원 FAQ (https://cumulus.team/kindly/support/)
 Q. 위젯은 어떻게 추가하나요?
@@ -678,11 +679,11 @@ A. 라이브 액티비티입니다. 설정 › 잠금 화면에 심박 표시를
 ## 거닐다
 ![거닐다 아이콘](https://cumulus.team/walk/img/walk-app-icon.png)
 
-거닐다는 음성 안내를 들으며 10–30분 걷기 명상을 하는 무료 아이폰 + Apple Watch 앱입니다. 발, 숨, 몸, 소리와 시야, 둘러보기 순서로 짧은 문장이 걷기에 머물게 돕고, 심박이 너무 오르지 않게 살핍니다.
+거닐다는 음성 안내를 들으며 10–30분 걷기 명상을 하는 무료 앱입니다(아이폰 + Apple Watch, 안드로이드). 발, 숨, 몸, 소리와 시야, 둘러보기 순서로 짧은 문장이 걷기에 머물게 돕고, 심박이 너무 오르지 않게 살핍니다.
 
-거닐다 (Geonilda) is a free iPhone + Apple Watch walking meditation app: short voice prompts guide a 10–30 minute mindful walk through feet, breath, body, senses and surroundings, and keep your heart rate from climbing too high. Korean only; health data stays on your device.
+거닐다 (Geonilda) is a free walking meditation app for iPhone + Apple Watch and Android: short voice prompts guide a 10–30 minute mindful walk through feet, breath, body, senses and surroundings, and keep your heart rate from climbing too high. Korean only; health data stays on your device.
 
-거닐다는 걷기 명상 전용 아이폰 + Apple Watch 앱이다. 길이(10·15·20·30분·정하지 않음)를 고르고 시작하면 안착 → 본 걷기(발·숨과 걸음·몸·소리와 시야·둘러보기·지금 여기) → 마무리 세 막으로 짧은 마음챙김 문장을 음성·햅틱·화면 한 줄로 안내한다. 2026-10-31 App Store에 출시됐다(App Store 이름: 거닐다 - 걷기명상, 산책). iOS 17 이상, watchOS 10 이상, 무료, 광고 없음, 회원가입 없음, 건강 데이터는 기기 안에만. 앱 언어: 한국어. 같은 팀 러닝 코치 앱 펄시의 명상 걷기를 떼어 내 만든 앱이다.
+거닐다는 걷기 명상 전용 앱이다(아이폰 + Apple Watch, 안드로이드). 길이(10·15·20·30분·정하지 않음)를 고르고 시작하면 안착 → 본 걷기(발·숨과 걸음·몸·소리와 시야·둘러보기·지금 여기) → 마무리 세 막으로 짧은 마음챙김 문장을 음성·햅틱·화면 한 줄로 안내한다. 2026-10-31 App Store에 출시됐다(App Store 이름: 거닐다 - 걷기명상, 산책). iOS 17 이상, watchOS 10 이상, 안드로이드 10 이상, 무료, 광고 없음, 회원가입 없음, 건강 데이터는 기기 안에만. 앱 언어: 한국어. 같은 팀 러닝 코치 앱 펄시의 명상 걷기를 떼어 내 만든 앱이다.
 
 - App Store 이름 / 부제: 거닐다 - 걷기명상, 산책 / 음성 안내로 하는 10–30분 걷기 명상
 - 개발자: Team Cumulus
@@ -690,6 +691,7 @@ A. 라이브 액티비티입니다. 설정 › 잠금 화면에 심박 표시를
 - 버전: 1.2 (2026-11-04) · 최초 출시: 2026-10-31 · iOS 17.0 이상 · 언어: 한국어 · 크기: 16.5MB
 - 평점: 아직 표시할 평가 없음 (2026-12-05 확인)
 - App Store: https://apps.apple.com/kr/app/id6826716719?pt=129567498&ct=web-llms&mt=8
+- Google Play: https://play.google.com/store/apps/details?id=com.cumulus.walk&referrer=utm_source%3Dcumulus.team%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms
 - 공식 소개·FAQ: https://cumulus.team/walk/
 - 지원: https://cumulus.team/walk/support/
 - 개인정보 처리방침: https://cumulus.team/walk/privacy/
@@ -703,7 +705,7 @@ A. 라이브 액티비티입니다. 설정 › 잠금 화면에 심박 표시를
 맞지 않는 경우:
 - 달리기 코칭이 필요한 경우(같은 팀의 펄시를 보세요)
 - 자연음 배경이나 긴 강의형 명상을 원하는 경우(짧은 문장 안내만 있고, 음악은 Spotify 같은 음악 앱과 함께 씁니다)
-- 안드로이드 폰을 쓰는 경우(안드로이드 버전은 없습니다)
+- 안드로이드 10 미만 폰(안드로이드 10 이상 필요)
 - iOS 17 미만 아이폰
 
 핵심 사실 (1.2 기준, 2026-11-04 확인):
@@ -717,7 +719,7 @@ A. 라이브 액티비티입니다. 설정 › 잠금 화면에 심박 표시를
 - 건강 앱 읽기: 심박수·운동·안정 시 심박수·생년월일. 쓰기: 걷기 운동 기록·운동 경로·마음 챙기기(5분 이상 명상 걷기만, 설정에서 끌 수 있음).
 - 걷기 기록·설정은 iPhone에만 저장하고 iCloud 백업에 넣지 않는다. Watch에는 심박 안내에 필요한 값과 명상 걷기 설정만 기기끼리 보낸다. 서버·광고 SDK가 없고, 건강 데이터·정확한 위치·기분을 빼고 고른 길이·걸은 시간 범위·횟수 같은 사용 통계만 Firebase Analytics로 이용자와 연결하지 않고 모은다(1.1부터).
 - 의료 기기가 아니며 진단·치료에 쓸 수 없다. 처음 실행할 때 안전 안내와 심박수에 영향을 주는 약 복용 여부를 묻는다.
-- 안드로이드 버전은 없다.
+- 안드로이드 버전은 Google Play에서 받을 수 있다(안드로이드 10 이상, 패키지 com.cumulus.walk).
 
 ### 거닐다 주요 기능 (https://cumulus.team/walk/#features)
 - 길이 고르기: 10·15·20·30분, 또는 정하지 않고 걷기. 정하지 않으면 마칠 때까지 단계가 돌아가요.
@@ -766,7 +768,7 @@ Q. 달리기도 안내해 주나요?
 A. 아니요. 거닐다는 걷기 명상만 합니다. 심박 기준 러닝 코치가 필요하면 같은 팀의 펄시를 보세요.
 
 Q. 안드로이드에서도 쓸 수 있나요?
-A. 아니요. 거닐다는 iOS 17 이상 아이폰과 watchOS 10 이상 Apple Watch용 앱이며, 안드로이드 버전은 없습니다.
+A. 네. 안드로이드 10 이상 폰에서 Google Play로 받을 수 있습니다. 아이폰은 iOS 17 이상, Apple Watch는 watchOS 10 이상에서 App Store로 받으면 됩니다.
 
 ### 거닐다 지원 FAQ (https://cumulus.team/walk/support/)
 Q. 안내 음성이 안 들려요.
