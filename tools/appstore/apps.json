@@ -194,7 +194,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/aa/93/62aa9398-6e97-d553-7254-264e58901014/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B9%A8%EA%B0%84%EB%82%A0/id6819717732",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       }
     },
@@ -316,10 +316,10 @@
           "trackId": 6819701703,
           "trackName": "출퇴근날씨",
           "bundleId": "com.cumulus.weatherfit",
-          "version": "1.1.0",
-          "currentVersionReleaseDate": "2026-10-25T01:46:35Z",
+          "version": "1.1.2",
+          "currentVersionReleaseDate": "2026-12-13T00:46:56Z",
           "releaseDate": "2026-10-12T07:00:00Z",
-          "releaseNotes": "• 새 \"이번 주\" 탭: 돌아오는 주말 토·일의 아침·낮·저녁 체감과 나들이하기 제일 좋은 때, 그때 옷차림을 알려드려요. 비가 오면 강수량까지 보여드려요.\n• 이번 주·다음 주 평일 출퇴근 체감을 한눈에 볼 수 있어요. 줄을 누르면 출근·퇴근 시각 체감과 옷차림이 펼쳐져요.\n• 옷차림 추천이 더 다양해졌어요. 날마다 다른 조합으로, 옷과 신발·소품을 나눠 읽기 쉽게 보여드려요.",
+          "releaseNotes": "출퇴근날씨를 동료나 가족에게 소개할 수 있어요. 오늘 탭 의견 카드의 \"친구에게 알려주기\", 이번 주 탭의 \"주말 계획, 같이 볼까요?\"를 누르면 공유 창이 열려요.",
           "genres": [
             "날씨",
             "라이프스타일"
@@ -332,7 +332,7 @@
           "trackContentRating": "4+",
           "averageUserRating": 5.0,
           "userRatingCount": 3,
-          "fileSizeBytes": "41540608",
+          "fileSizeBytes": "41548800",
           "minimumOsVersion": "15.1",
           "languageCodesISO2A": [
             "KO"
@@ -340,9 +340,9 @@
           "formattedPrice": "무료",
           "price": 0.0,
           "currency": "KRW",
-          "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/da/fd/58dafddf-fa3f-f3dc-247b-7f044d14811b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/c2/92/55c292e4-2ce1-5df6-2db9-5fd110d58130/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/%EC%B6%9C%ED%87%B4%EA%B7%BC%EB%82%A0%EC%94%A8/id6819701703",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       },
       "languageOverride": [
@@ -641,7 +641,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/74/8f/8a748f6f-6238-0062-0e60-2a4f3681fd1f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/lifestamp-%EB%82%A0%EC%A7%9C-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6821004763",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         },
         "us": {
           "trackId": 6821004763,
@@ -680,7 +680,7 @@
           "currency": "USD",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/74/8f/8a748f6f-6238-0062-0e60-2a4f3681fd1f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/us/app/lifestamp-date-stamp-camera/id6821004763",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       }
     },
@@ -956,7 +956,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/cf/6f/e0cf6f09-50df-e52b-851f-d2921e200d1d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/kindly-%EC%B9%B4%EC%9D%B8%EB%93%A4%EB%A6%AC-%EB%8B%A4%EC%A0%95%ED%95%9C-%EB%A7%90-%EC%A2%8B%EC%9D%80-%EC%82%AC%EB%9E%8C/id6819722166",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       },
       "languageOverride": [
@@ -1239,7 +1239,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/be/e6/3fbee699-b390-c105-991c-ac27fbe7dbe6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/pixder-%EC%8A%A4%EC%99%80%EC%9D%B4%ED%94%84-%EC%82%AC%EC%A7%84-%EC%A0%95%EB%A6%AC/id6821498179",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         },
         "us": {
           "trackId": 6821498179,
@@ -1278,7 +1278,7 @@
           "currency": "USD",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/be/e6/3fbee699-b390-c105-991c-ac27fbe7dbe6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/us/app/pixder-swipe-photo-cleaner/id6821498179",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       },
       "play": {
@@ -1473,7 +1473,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/55/2d/25552d80-13fb-c0dd-1ff5-6a31c920b89c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/pulsie/id6822345508",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       }
     },
@@ -1672,7 +1672,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/a4/20/fca420ac-c1a9-c476-70fa-7d47a99a2b66/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/%EA%B1%B0%EB%8B%90%EB%8B%A4-%EA%B1%B7%EA%B8%B0%EB%AA%85%EC%83%81-%EC%82%B0%EC%B1%85/id6826716719",
-          "checked": "2026-12-05"
+          "checked": "2026-12-18"
         }
       }
     }
