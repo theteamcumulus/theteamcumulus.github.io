@@ -68,8 +68,9 @@
 <script>
 (function () {
   'use strict';
-  var IOS = 'https://apps.apple.com/kr/app/id6845878738';
-  var ANDROID = 'https://play.google.com/store/apps/details?id=com.cumulus.geumseul';
+  // campaign tags only (no invite data): counts installs that came from partner invites
+  var IOS = 'https://apps.apple.com/kr/app/id6845878738?pt=129567498&ct=share-invite&mt=8';
+  var ANDROID = 'https://play.google.com/store/apps/details?id=com.cumulus.geumseul&referrer=' + encodeURIComponent('utm_source=geumseul&utm_medium=invite&utm_campaign=share-invite');
   // the code and key stay in the fragment: read here, never sent, stored or logged
   var match = /GS1-([A-HJ-NP-Z2-9]{8})-([A-Za-z0-9_-]{43})(?![A-Za-z0-9_-])/i.exec(decodeURIComponent(location.hash || ''));
   if (!match) { document.getElementById('empty').hidden = false; return; }

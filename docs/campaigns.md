@@ -28,6 +28,8 @@ SNS 설치 바로가기(2026-12-19, `tools/golinks/build.py`가 만든다. apps.
 |---|---|---|
 | `/go/<slug>/` | 아이폰 → App Store, 안드로이드 → Google Play로 바로 이동. 그 기기용 앱이 없거나 PC면 버튼 표시. `?c=<ct>`로 캠페인 변경(`sns-threads`면 Play utm_source=threads) | 기본 `sns-instagram` |
 | `/ig/` | 인스타그램 프로필 링크용 앱 모음. 설치 버튼이 기기에 맞는 스토어로 간다 | `sns-instagram-bio` |
+| `/geumseul/invite/` | 금슬 파트너 초대 페이지의 설치 버튼(초대 코드는 # 뒤라 스토어로 보내지 않음) | `share-invite` (Play: utm_source=geumseul, utm_medium=invite) |
+| 사이트 페이지 → `/go/<slug>/?c=web-…` | 검색 유입 페이지의 설치 버튼(예: web-2027-seollal-hero) | Play: utm_source=cumulus.team, utm_medium=web |
 
 Play referrer는 `utm_source=instagram&utm_medium=social&utm_campaign=<ct>`. 두 페이지 모두 noindex이고 sitemap에 넣지 않는다.
 
