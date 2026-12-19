@@ -11,10 +11,10 @@
   <script>
   (function(){var ua=navigator.userAgent||'';var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);var isAndroid=/Android/.test(ua);
     var m=/[?&]c=([a-z0-9-]{1,40})(&|$)/.exec(location.search);var ct=m?m[1]:'sns-instagram';
-    var src=(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];
+    var web=/^web-/.test(ct);var src=web?'cumulus.team':(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];var med=web?'web':'social';
     var ios="", pkg="com.cumulus.songbook";
     var iosUrl=ios?ios+'?pt=129567498&ct='+ct+'&mt=8':'';
-    var playUrl=pkg?'https://play.google.com/store/apps/details?id='+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=social&utm_campaign='+ct):'';
+    var playUrl=pkg?'https://play.google.com/store/apps/details?id='+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';
     window.__go={ios:iosUrl,play:playUrl};
     if(isIOS&&iosUrl){location.replace(iosUrl);}else if(isAndroid&&playUrl){location.replace(playUrl);}
   })();

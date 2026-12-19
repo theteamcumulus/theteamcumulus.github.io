@@ -1,7 +1,7 @@
 """SNS 설치 바로가기 페이지 생성 (2026-12-19).
 
 - /go/<slug>/ : 기기를 보고 바로 스토어로 보낸다. 아이폰 → App Store(pt·ct 캠페인), 안드로이드 → Google Play(referrer utm).
-  그 기기용 앱이 없거나 PC면 버튼과 랜딩 링크를 보여 준다. ?c=<ct>로 캠페인 이름을 바꿀 수 있다(기본 sns-instagram).
+  그 기기용 앱이 없거나 PC면 버튼과 랜딩 링크를 보여 준다. ?c=<ct>로 캠페인 이름을 바꿀 수 있다(기본 sns-instagram). web-로 시작하면 사이트 유입(utm_source=cumulus.team, utm_medium=web)으로 센다.
 - /ig/ : 인스타그램 프로필 링크용 앱 모음. 각 앱의 설치 버튼이 기기에 맞는 스토어로 바로 간다(ct sns-instagram-bio).
 원본은 tools/appstore/apps.json. 저장소 루트에서 `python3 tools/golinks/build.py`.
 """
@@ -81,10 +81,10 @@ def go_page(app, pt):
   <script>
   (function(){{{JS_DETECT}
     var m=/[?&]c=([a-z0-9-]{{1,40}})(&|$)/.exec(location.search);var ct=m?m[1]:'{DEFAULT_CT}';
-    var src=(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];
+    var web=/^web-/.test(ct);var src=web?'cumulus.team':(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];var med=web?'web':'social';
     var ios={json.dumps(ios)}, pkg={json.dumps(pkg)};
     var iosUrl=ios?ios+'?pt={pt}&ct='+ct+'&mt=8':'';
-    var playUrl=pkg?'{PLAY}'+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=social&utm_campaign='+ct):'';
+    var playUrl=pkg?'{PLAY}'+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';
     window.__go={{ios:iosUrl,play:playUrl}};
     if(isIOS&&iosUrl){{location.replace(iosUrl);}}else if(isAndroid&&playUrl){{location.replace(playUrl);}}
   }})();
