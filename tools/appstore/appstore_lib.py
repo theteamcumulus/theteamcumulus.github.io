@@ -496,6 +496,8 @@ def org_node(data):
         node['founder'] = {'@type': 'Person', 'name': s['representative']}
     if s.get('businessNumber'):
         node['taxID'] = s['businessNumber']
+    if s.get('sameAs'):
+        node['sameAs'] = list(s['sameAs'])
     return node
 
 

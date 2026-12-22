@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 PLAY = 'https://play.google.com/store/apps/details?id='
 DEFAULT_CT = 'sns-instagram'
 BIO_CT = 'sns-instagram-bio'
+DEV_URL = ''
 # 프로필 페이지 순서: 최근 출시·홍보 중인 앱 먼저.
 ORDER = ['geumseul', 'songbook', 'weatherfit', 'redday', 'lifestamp', 'pixder', 'kindly', 'walk', 'pulsie']
 
@@ -22,6 +23,8 @@ def load_apps():
     with open(os.path.join(ROOT, 'tools/appstore/apps.json'), encoding='utf-8') as f:
         data = json.load(f)
     pt = data['site']['pt']
+    global DEV_URL
+    DEV_URL = data['site'].get('appStoreDeveloper', '')
     apps = {}
     for a in data['apps']:
         play = a.get('play') or {}
@@ -169,7 +172,7 @@ def bio_page(apps, pt):
   <ul>
 {chr(10).join(items)}
   </ul>
-  <footer><a href="/">cumulus.team 전체 보기</a></footer>
+  <footer>{f'<a href="{DEV_URL}?pt={pt}&amp;ct={BIO_CT}&amp;mt=8">App Store에서 Team Cumulus 앱 모두 보기</a> · ' if DEV_URL else ''}<a href="/">cumulus.team 전체 보기</a></footer>
 </main>
 <script>
 (function(){{{JS_DETECT}

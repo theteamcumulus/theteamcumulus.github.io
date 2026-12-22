@@ -12,6 +12,12 @@
     },
     "pt": "129567498",
     "logo": "/assets/logo-512.png",
+    "appStoreDeveloper": "https://apps.apple.com/kr/developer/team-cumulus/id6845878740",
+    "sameAs": [
+      "https://apps.apple.com/kr/developer/team-cumulus/id6845878740",
+      "https://www.instagram.com/cumulus.team/",
+      "https://www.threads.com/@cumulus.team"
+    ],
     "hubModified": "2026-10-28"
   },
   "apps": [
@@ -194,7 +200,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/aa/93/62aa9398-6e97-d553-7254-264e58901014/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B9%A8%EA%B0%84%EB%82%A0/id6819717732",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       }
     },
@@ -342,7 +348,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/c2/92/55c292e4-2ce1-5df6-2db9-5fd110d58130/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/%EC%B6%9C%ED%87%B4%EA%B7%BC%EB%82%A0%EC%94%A8/id6819701703",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       },
       "languageOverride": [
@@ -641,7 +647,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/74/8f/8a748f6f-6238-0062-0e60-2a4f3681fd1f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/lifestamp-%EB%82%A0%EC%A7%9C-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6821004763",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         },
         "us": {
           "trackId": 6821004763,
@@ -680,7 +686,7 @@
           "currency": "USD",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/74/8f/8a748f6f-6238-0062-0e60-2a4f3681fd1f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/us/app/lifestamp-date-stamp-camera/id6821004763",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       }
     },
@@ -956,7 +962,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/cf/6f/e0cf6f09-50df-e52b-851f-d2921e200d1d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/kindly-%EC%B9%B4%EC%9D%B8%EB%93%A4%EB%A6%AC-%EB%8B%A4%EC%A0%95%ED%95%9C-%EB%A7%90-%EC%A2%8B%EC%9D%80-%EC%82%AC%EB%9E%8C/id6819722166",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       },
       "languageOverride": [
@@ -1239,7 +1245,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/be/e6/3fbee699-b390-c105-991c-ac27fbe7dbe6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/pixder-%EC%8A%A4%EC%99%80%EC%9D%B4%ED%94%84-%EC%82%AC%EC%A7%84-%EC%A0%95%EB%A6%AC/id6821498179",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         },
         "us": {
           "trackId": 6821498179,
@@ -1278,7 +1284,7 @@
           "currency": "USD",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/be/e6/3fbee699-b390-c105-991c-ac27fbe7dbe6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/us/app/pixder-swipe-photo-cleaner/id6821498179",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       },
       "play": {
@@ -1473,7 +1479,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/55/2d/25552d80-13fb-c0dd-1ff5-6a31c920b89c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/pulsie/id6822345508",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       }
     },
@@ -1672,7 +1678,7 @@
           "currency": "KRW",
           "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/a4/20/fca420ac-c1a9-c476-70fa-7d47a99a2b66/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
           "trackViewUrl": "https://apps.apple.com/kr/app/%EA%B1%B0%EB%8B%90%EB%8B%A4-%EA%B1%B7%EA%B8%B0%EB%AA%85%EC%83%81-%EC%82%B0%EC%B1%85/id6826716719",
-          "checked": "2026-12-18"
+          "checked": "2026-12-22"
         }
       }
     }
