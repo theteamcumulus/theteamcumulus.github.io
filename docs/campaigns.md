@@ -31,7 +31,7 @@ SNS 설치 바로가기(2026-12-19, `tools/golinks/build.py`가 만든다. apps.
 | `/geumseul/invite/` | 금슬 파트너 초대 페이지의 설치 버튼(초대 코드는 # 뒤라 스토어로 보내지 않음) | `share-invite` (Play: utm_source=geumseul, utm_medium=invite) |
 | 사이트 페이지 → `/go/<slug>/?c=web-…` | 검색 유입 페이지의 설치 버튼(예: web-2027-seollal-hero) | Play: utm_source=cumulus.team, utm_medium=web |
 
-Play referrer는 `utm_source=instagram&utm_medium=social&utm_campaign=<ct>`. 두 페이지 모두 noindex이고 sitemap에 넣지 않는다.
+`/go/` Play referrer의 source·medium은 ct 접두어로 정한다: `web-`→cumulus.team·web, `sns-<곳>`→<곳>·social, `share-`→<앱>·share, `app-`·`xpromo-`→<앱>·app, `community-<곳>`→<곳>·community, `qr-`→qr·offline, 그 밖과 c 없음→instagram·social. campaign은 항상 ct. 두 페이지 모두 noindex이고 sitemap에 넣지 않는다.
 
 예약(사이트 밖에서 쓸 때): `sns-instagram`, `sns-threads`, `sns-x`, `community-<이름>`, `qr-offline`.
 
@@ -40,7 +40,10 @@ Play referrer는 `utm_source=instagram&utm_medium=social&utm_campaign=<ct>`. 두
 | ct | 위치 | 적용 앱 |
 |---|---|---|
 | `app-share` | 앱의 "친구에게 알려주기" 공유 링크 | redday |
-| `app-crosspromo` | 다른 Cumulus 앱 설정의 "팀 커뮬러스의 다른 앱" 행 (빨간날 1.0.8부터 → 출퇴근날씨) | weatherfit |
+| `app-share` | Android 빨간날 공유 링크는 `/go/redday/?c=app-share`(2.0 다음 빌드부터) | redday |
+| `app-crosspromo` | 다른 Cumulus 앱 설정의 "팀 커뮬러스의 다른 앱" 행 (빨간날 1.0.8부터 → 출퇴근날씨). Android는 Play 직링크 referrer `utm_source=<출발 앱>&utm_medium=app&utm_campaign=app-crosspromo` | weatherfit |
+| `share-holiday` | 빨간날 달력 '다음 연휴' 카드의 "연휴 자랑하기" 텍스트 공유 → `/go/redday/?c=share-holiday` | redday |
+| `app-redday` | 빨간날 '다음 연휴' 카드의 연차 순위 링크 → `/redday/2027-leave-plan/?c=app-redday`(페이지 방문 표시만, 페이지 안 설치 버튼은 web-… 그대로) | 사이트 |
 | `sns-instagram-story` | 인스타 스토리 링크 스티커 | weatherfit |
 
 ## 고칠 때

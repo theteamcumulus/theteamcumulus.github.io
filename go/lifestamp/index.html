@@ -11,7 +11,13 @@
   <script>
   (function(){var ua=navigator.userAgent||'';var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);var isAndroid=/Android/.test(ua);
     var m=/[?&]c=([a-z0-9-]{1,40})(&|$)/.exec(location.search);var ct=m?m[1]:'sns-instagram';
-    var web=/^web-/.test(ct);var src=web?'cumulus.team':(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];var med=web?'web':'social';
+    var src='instagram',med='social',k;
+    if(/^web-/.test(ct)){src='cumulus.team';med='web';}
+    else if(k=/^sns-([a-z]+)/.exec(ct)){src=k[1];}
+    else if(/^share-/.test(ct)){src='lifestamp';med='share';}
+    else if(/^(app|xpromo)-/.test(ct)){src='lifestamp';med='app';}
+    else if(k=/^community-([a-z0-9]+)/.exec(ct)){src=k[1];med='community';}
+    else if(/^qr-/.test(ct)){src='qr';med='offline';}
     var ios="https://apps.apple.com/kr/app/id6821004763", pkg="com.cumulus.lifestamp";
     var iosUrl=ios?ios+'?pt=129567498&ct='+ct+'&mt=8':'';
     var playUrl=pkg?'https://play.google.com/store/apps/details?id='+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';

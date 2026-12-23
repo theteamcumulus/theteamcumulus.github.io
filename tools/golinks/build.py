@@ -84,7 +84,13 @@ def go_page(app, pt):
   <script>
   (function(){{{JS_DETECT}
     var m=/[?&]c=([a-z0-9-]{{1,40}})(&|$)/.exec(location.search);var ct=m?m[1]:'{DEFAULT_CT}';
-    var web=/^web-/.test(ct);var src=web?'cumulus.team':(/^sns-([a-z]+)/.exec(ct)||[0,'instagram'])[1];var med=web?'web':'social';
+    var src='instagram',med='social',k;
+    if(/^web-/.test(ct)){{src='cumulus.team';med='web';}}
+    else if(k=/^sns-([a-z]+)/.exec(ct)){{src=k[1];}}
+    else if(/^share-/.test(ct)){{src='{app['slug']}';med='share';}}
+    else if(/^(app|xpromo)-/.test(ct)){{src='{app['slug']}';med='app';}}
+    else if(k=/^community-([a-z0-9]+)/.exec(ct)){{src=k[1];med='community';}}
+    else if(/^qr-/.test(ct)){{src='qr';med='offline';}}
     var ios={json.dumps(ios)}, pkg={json.dumps(pkg)};
     var iosUrl=ios?ios+'?pt={pt}&ct='+ct+'&mt=8':'';
     var playUrl=pkg?'{PLAY}'+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';
