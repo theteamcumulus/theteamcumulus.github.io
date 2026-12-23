@@ -18,10 +18,10 @@
     else if(/^(app|xpromo)-/.test(ct)){src='pulsie';med='app';}
     else if(k=/^community-([a-z0-9]+)/.exec(ct)){src=k[1];med='community';}
     else if(/^qr-/.test(ct)){src='qr';med='offline';}
-    var ios="https://apps.apple.com/kr/app/id6822345508", pkg="";
+    var ios="https://apps.apple.com/kr/app/id6822345508", pkg="";var en=false;
     var iosUrl=ios?ios+'?pt=129567498&ct='+ct+'&mt=8':'';
     var playUrl=pkg?'https://play.google.com/store/apps/details?id='+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';
-    window.__go={ios:iosUrl,play:playUrl};
+    window.__go={ios:iosUrl,play:playUrl,en:en};
     if(isIOS&&iosUrl){location.replace(iosUrl);}else if(isAndroid&&playUrl){location.replace(playUrl);}
   })();
   </script>
@@ -51,7 +51,7 @@
   <p class="lead">내 심박에 맞춘 러닝 코치</p>
   <div class="stack">
     <a class="btn primary" id="ios" href="https://apps.apple.com/kr/app/id6822345508?pt=129567498&amp;ct=sns-instagram&amp;mt=8">App Store에서 받기</a>
-    <a class="btn secondary" href="/pulsie/">앱 소개 보기</a>
+    <a class="btn secondary" id="about" href="/pulsie/">앱 소개 보기</a>
   </div>
   <p class="note">지금은 아이폰 앱만 있어요.</p>
   <p class="note">스토어로 넘어가지 않으면 위 버튼을 눌러 주세요.</p>

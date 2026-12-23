@@ -18,6 +18,7 @@
 | `web-landing-howto` | 랜딩 "설치/사용 방법"의 앱 이름 링크 | weatherfit, redday, lifory |
 | `web-landing-bottom` | 랜딩 하단 버튼 | weatherfit, redday, onlumi, lifory |
 | `web-landing-en-hero` / `-howto` / `-bottom` | 영어 랜딩(`/<app>/en/`) 같은 위치 | onlumi(hero·bottom), lifory |
+| `web-en-cleanup-app` | 영어 검색 페이지 `/pixder/en/iphone-photo-cleanup/`의 설치 버튼 | pixder |
 | `web-support` / `web-support-en` | 지원 페이지 상단 App Store 링크 | weatherfit, redday, onlumi(+en) |
 | `web-llms` | /llms.txt 앱 항목 (AI 검색·에이전트 경유) | 전 앱 |
 | `web-hub` | 허브(/) 앱 카드의 "App Store에서 보기" | 출시된 앱 |
@@ -32,6 +33,8 @@ SNS 설치 바로가기(2026-12-19, `tools/golinks/build.py`가 만든다. apps.
 | 사이트 페이지 → `/go/<slug>/?c=web-…` | 검색 유입 페이지의 설치 버튼(예: web-2027-seollal-hero) | Play: utm_source=cumulus.team, utm_medium=web |
 
 `/go/` Play referrer의 source·medium은 ct 접두어로 정한다: `web-`→cumulus.team·web, `sns-<곳>`→<곳>·social, `share-`→<앱>·share, `app-`·`xpromo-`→<앱>·app, `community-<곳>`→<곳>·community, `qr-`→qr·offline, 그 밖과 c 없음→instagram·social. campaign은 항상 ct. 두 페이지 모두 noindex이고 sitemap에 넣지 않는다.
+
+여러 나라에 파는 앱(영어 페이지의 주소가 `/app/id…`인 앱)의 `/go/`는 폰 언어가 한국어가 아니면 국가 자동 주소와 영어 화면을 쓴다(2026-12-23). 한국 전용 앱은 항상 `/kr/`.
 
 예약(사이트 밖에서 쓸 때): `sns-instagram`, `sns-threads`, `sns-x`, `community-<이름>`, `qr-offline`.
 

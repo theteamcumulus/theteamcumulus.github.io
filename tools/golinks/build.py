@@ -2,6 +2,7 @@
 
 - /go/<slug>/ : 기기를 보고 바로 스토어로 보낸다. 아이폰 → App Store(pt·ct 캠페인), 안드로이드 → Google Play(referrer utm).
   그 기기용 앱이 없거나 PC면 버튼과 랜딩 링크를 보여 준다. ?c=<ct>로 캠페인 이름을 바꿀 수 있다(기본 sns-instagram). web-로 시작하면 사이트 유입(utm_source=cumulus.team, utm_medium=web)으로 센다.
+  여러 나라에 파는 앱은 폰 언어가 한국어가 아니면 국가 자동 App Store 주소와 영어 화면으로 바뀐다(2026-12-23).
 - /ig/ : 인스타그램 프로필 링크용 앱 모음. 각 앱의 설치 버튼이 기기에 맞는 스토어로 바로 간다(ct sns-instagram-bio).
 원본은 tools/appstore/apps.json. 저장소 루트에서 `python3 tools/golinks/build.py`.
 """
@@ -28,10 +29,14 @@ def load_apps():
     apps = {}
     for a in data['apps']:
         play = a.get('play') or {}
+        # 여러 나라에 파는 앱은 영어 페이지의 국가 없는 주소(/app/id…)를 쓴다. 한국 전용 앱은 없음(None).
+        world = next((p['storeUrl'] for p in a['pages'] if p.get('lang') == 'en' and '/kr/' not in p['storeUrl']), None)
         apps[a['slug']] = {
             'slug': a['slug'], 'name': a['name']['ko'], 'sub': (a.get('subtitle') or {}).get('ko', ''),
             'ios': a['pages'][0]['storeUrl'] if a.get('status') == 'live' else None,
             'android': play['packageId'] if play.get('status') == 'live' else None,
+            'world': world if a.get('status') == 'live' else None,
+            'name_en': a['name'].get('en', a['name']['ko']), 'sub_en': (a.get('subtitle') or {}).get('en', ''),
         }
     for a in data.get('androidApps', []):
         apps[a['slug']] = {'slug': a['slug'], 'name': a['name']['ko'], 'sub': (a.get('subtitle') or {}).get('ko', ''),
@@ -66,6 +71,16 @@ def go_page(app, pt):
     if pkg:
         ref = quote(f'utm_source=instagram&utm_medium=social&utm_campaign={DEFAULT_CT}', safe='')
         buttons.append(f'<a class="btn {"secondary" if ios else "primary"}" id="android" href="{PLAY}{pkg}&amp;referrer={ref}">Google Play에서 받기</a>')
+    world = app.get('world') or ''
+    # 폰 언어가 한국어가 아니면 국가 자동 주소와 영어 화면을 쓴다(한국 전용 앱은 그대로).
+    pick_world = f"var en=!/^ko/i.test(navigator.language||'');if(en)ios={json.dumps(world)};" if world else 'var en=false;'
+    texts = {'h1': app.get('name_en'), '.lead': app.get('sub_en'), '#ios': 'Download on the App Store', '#android': 'Get it on Google Play',
+             '#about': 'About the app', '.note': 'If the store didn’t open, tap a button above.'}
+    to_en = ''
+    if world:
+        to_en = (f"if(g.en){{document.documentElement.lang='en';document.title={json.dumps('Get ' + app['name_en'])};"
+                 f"var t={json.dumps(texts, ensure_ascii=False)};for(var q in t){{var n=document.querySelector(q);if(n)n.textContent=t[q];}}"
+                 f"document.getElementById('about').href='/{app['slug']}/en/';}}")
     only = ''
     if not ios:
         only = '<p class="note">지금은 안드로이드 앱만 있어요. 아이폰 앱은 준비 중이에요.</p>'
@@ -91,10 +106,10 @@ def go_page(app, pt):
     else if(/^(app|xpromo)-/.test(ct)){{src='{app['slug']}';med='app';}}
     else if(k=/^community-([a-z0-9]+)/.exec(ct)){{src=k[1];med='community';}}
     else if(/^qr-/.test(ct)){{src='qr';med='offline';}}
-    var ios={json.dumps(ios)}, pkg={json.dumps(pkg)};
+    var ios={json.dumps(ios)}, pkg={json.dumps(pkg)};{pick_world}
     var iosUrl=ios?ios+'?pt={pt}&ct='+ct+'&mt=8':'';
     var playUrl=pkg?'{PLAY}'+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';
-    window.__go={{ios:iosUrl,play:playUrl}};
+    window.__go={{ios:iosUrl,play:playUrl,en:en}};
     if(isIOS&&iosUrl){{location.replace(iosUrl);}}else if(isAndroid&&playUrl){{location.replace(playUrl);}}
   }})();
   </script>
@@ -112,14 +127,14 @@ def go_page(app, pt):
   <p class="lead">{e(app['sub'])}</p>
   <div class="stack">
     {chr(10).join('    ' + b for b in buttons).strip()}
-    <a class="btn secondary" href="/{app['slug']}/">앱 소개 보기</a>
+    <a class="btn secondary" id="about" href="/{app['slug']}/">앱 소개 보기</a>
   </div>
   {only}
   <p class="note">스토어로 넘어가지 않으면 위 버튼을 눌러 주세요.</p>
 </main>
 <script>
 (function(){{var g=window.__go||{{}};var a=document.getElementById('ios'),b=document.getElementById('android');
-if(a&&g.ios)a.href=g.ios;if(b&&g.play)b.href=g.play;}})();
+if(a&&g.ios)a.href=g.ios;if(b&&g.play)b.href=g.play;{to_en}}})();
 </script>
 </body>
 </html>

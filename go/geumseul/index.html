@@ -18,10 +18,10 @@
     else if(/^(app|xpromo)-/.test(ct)){src='geumseul';med='app';}
     else if(k=/^community-([a-z0-9]+)/.exec(ct)){src=k[1];med='community';}
     else if(/^qr-/.test(ct)){src='qr';med='offline';}
-    var ios="", pkg="com.cumulus.geumseul";
+    var ios="", pkg="com.cumulus.geumseul";var en=false;
     var iosUrl=ios?ios+'?pt=129567498&ct='+ct+'&mt=8':'';
     var playUrl=pkg?'https://play.google.com/store/apps/details?id='+pkg+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium='+med+'&utm_campaign='+ct):'';
-    window.__go={ios:iosUrl,play:playUrl};
+    window.__go={ios:iosUrl,play:playUrl,en:en};
     if(isIOS&&iosUrl){location.replace(iosUrl);}else if(isAndroid&&playUrl){location.replace(playUrl);}
   })();
   </script>
@@ -51,7 +51,7 @@
   <p class="lead">커플·부부를 위한 사랑 습관</p>
   <div class="stack">
     <a class="btn primary" id="android" href="https://play.google.com/store/apps/details?id=com.cumulus.geumseul&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dsns-instagram">Google Play에서 받기</a>
-    <a class="btn secondary" href="/geumseul/">앱 소개 보기</a>
+    <a class="btn secondary" id="about" href="/geumseul/">앱 소개 보기</a>
   </div>
   <p class="note">지금은 안드로이드 앱만 있어요. 아이폰 앱은 준비 중이에요.</p>
   <p class="note">스토어로 넘어가지 않으면 위 버튼을 눌러 주세요.</p>
